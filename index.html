@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Frontend Clone</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="src/styles.css" />
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-left">
+            <img src="./src/logo/logo.png" class="logo">
+        </div>
+        <div class="nav-right">
+
+            <h1 class="nav-heading">Demo Client - Lease AI Demo</h1>
+
+            <div class="nav-item">
+                <img src="./src/icons/home.svg" class="icon">
+                <span>Home</span>
+            </div>
+
+            <div class="nav-item">
+                <img src="./src/icons/task.svg" class="icon">
+                <span>My Task</span>
+            </div>
+
+            <div class="nav-item">
+                <img src="./src/icons/report.svg" class="icon">
+                <span>Report Builder</span>
+            </div>
+
+            <div class="nav-item">
+                <img src="./src/icons/queue.svg" class="icon">
+                <span>Reports In Queue</span>
+            </div>
+
+            <div class="profile">
+                <img src="./src/icons/profile.png" class="avatar">
+                <span class="username">Brian Storme</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sub-Header Toolbar -->
+    <div class="sub-header">
+        <!-- Left Section: Arrows + Property Info -->
+        <div class="sub-header-left">
+            <button class="arrow-btn" id="prev-btn">
+                <img src="./src/icons/left.svg" alt="Previous">
+            </button>
+
+            <div class="property-info">
+                <p class="property-para">Property Name <span class="property-span">Demo Property 16</span></p>
+                <p class="property-para">Tenant Name:<span class="property-span"> Film Association Group</span></p>
+            </div>
+
+            <button class="arrow-btn" id="next-btn">
+                <img src="./src/icons/right.svg" alt="Next">
+            </button>
+        </div>
+
+        <!-- Right Section: Workflow + Add Record + Menu -->
+        <div class="sub-header-right">
+            <div class="search-box">
+                <input type="text" class="search-input" placeholder="Search Record" id="search-record">
+                <img src="./src/icons/search.svg" class="search-icon" alt="Search">
+            </div>
+            <div class="workflow-status">
+                <span>Workflow Status : </span>
+                <div class="status-active">
+                    <p>Active <icon class="icon-status"><img src="./src/icons/activeRight.svg" alt="Next"></icon>
+                    </p>
+                </div>
+            </div>
+
+            <button class="add-record-btn" id="add-record-btn">
+                Add Record <icon class="icon-add"><img src="./src/icons/add.svg" alt="Next"></icon>
+            </button>
+
+            <button class="menu-btn" id="menu-btn">
+                <img src="./src/icons/menu.svg" alt="Menu">
+            </button>
+        </div>
+    </div>
+
+    <!-- Section Toolbar -->
+    <div class="section-toolbar">
+        <div class="section-toolbar-left">
+            <button class="sections-btn" id="sections-btn">
+                Sections <img src="./src/icons/sectionSearch.svg" alt="Search">
+            </button>
+            <button class="collapse-all-btn" id="collapse-all-btn">
+                Collapse All <img src="./src/icons/collapse.svg" alt="Collapse">
+            </button>
+        </div>
+    </div>
+
+    <!-- Lease Information Card -->
+    <div class="lease-card">
+        <!-- Card Header -->
+        <div class="lease-card-header">
+            <h2 class="lease-card-title">Lease Information</h2>
+            <div class="lease-card-actions">
+                <button class="lease-icon-btn1" id="lease-info-btn">
+                    <img src="./src/icons/info.svg" alt="More">
+                </button>
+                <button class="lease-icon-btn2" id="lease-collapse-btn">
+                    <img src="./src/icons/arrowTop.svg" alt="Collapse">
+                </button>
+            </div>
+        </div>
+
+        <!-- Row 1 -->
+        <div class="lease-row">
+            <div class="lease-field">
+                <span class="lease-label">Portfolio Name</span>
+                <span class="lease-value">Demo Portfolio 16</span>
+            </div>
+            <div class="lease-field">
+                <span class="lease-label">Property ID</span>
+                <span class="lease-value">P016</span>
+            </div>
+            <div class="lease-field">
+                <span class="lease-label">Abstract Purpose</span>
+                <span class="lease-value">New Lease</span>
+            </div>
+            <div class="lease-field">
+                <span class="lease-label">Abstract Date</span>
+                <span class="lease-value">14/03/2020</span>
+            </div>
+            <div class="lease-field">
+                <span class="lease-label">Abstract Type</span>
+                <span class="lease-value"></span>
+            </div>
+            <div class="lease-field">
+                <span class="lease-label">If Exception</span>
+                <span class="lease-value"></span>
+            </div>
+        </div>
+
+        <!-- Row 2 -->
+        <div class="lease-row">
+            <div class="lease-field">
+                <span class="lease-label">Lease ID/ Tenant Name</span>
+                <span class="lease-value">Film Association Group</span>
+            </div>
+            <div class="lease-field">
+                <span class="lease-label">Master Occupant ID</span>
+                <span class="lease-value">FAG2355</span>
+            </div>
+            <div class="lease-field">
+                <span class="lease-label">Legal Name</span>
+                <a href="#" class="lease-value-link">Film Association Group,LLC</a>
+            </div>
+            <div class="lease-field">
+                <span class="lease-label">DBA Name / Trade Name</span>
+                <a href="#" class="lease-value-link">Film Association Group,DBA</a>
+            </div>
+            <div class="lease-field">
+                <span class="lease-label">Occupant Name</span>
+                <span class="lease-value">Film Association Group OCC</span>
+            </div>
+        </div>
+
+        <!-- Notes -->
+        <div class="lease-notes">
+            <span class="lease-notes-label">Notes</span>
+            <p class="lease-notes-text">LL's consent not be unreasonably withheld. LL may consider in granting or
+                withholding such consent are whether the subtenant or assignee are financially stable, has experience in
+                owing and operating nfirst run multiplex movie theaters with stadium seating in numerous locations with
+                at least 100 screens in the aggregate, are recognized on the industry for running quality theaters, and
+                are of national stature.</p>
+        </div>
+    </div>
+
+    <!-- Lease Activity Card -->
+    <div class="lease-card">
+        <!-- Card Header -->
+        <div class="lease-card-header">
+            <h2 class="lease-card-title">Lease Activity</h2>
+            <div class="lease-card-actions">
+                <button class="lease-icon-btn1" id="activity-info-btn">
+                    <img src="./src/icons/info.svg" alt="More">
+                </button>
+                <button class="lease-icon-btn2" id="activity-grid-btn">
+                    <img src="./src/icons/grid.svg" alt="Grid" class="grid-icon">
+                </button>
+                <button class="lease-icon-btn2" id="activity-collapse-btn">
+                    <img src="./src/icons/arrowTop.svg" alt="Collapse">
+                </button>
+            </div>
+        </div>
+
+        <!-- Table -->
+        <div class="activity-table-wrapper">
+            <table class="activity-table">
+                <thead>
+                    <tr class="activity-table-header">
+                        <th class="col-filter">
+                            <img src="./src/icons/filter.svg" alt="Filter" class="filter-icon">
+                        </th>
+                        <th class="col-checkbox"><input type="checkbox" id="select-all"></th>
+                        <th>Activity Name <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
+                        <th>Activity Sequence <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
+                        <th>MRI Lease ID <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
+                        <th>Suite ID <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
+                        <th>Sign Date <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
+                        <th>Lease Begin Date <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
+                        <th>Lease Expiration <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
+                        <th>Request Type <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
+                        <th>Request Received Date <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="col-filter"></td>
+                        <td class="col-checkbox"><input type="checkbox"></td>
+                        <td>Amendment</td>
+                        <td>1</td>
+                        <td>Av.Javier Barr...</td>
+                        <td>Av.Javier Barr...</td>
+                        <td>Mexico City</td>
+                        <td>Cool Santa Fe</td>
+                        <td>01210</td>
+                        <td>Mexico</td>
+                        <td></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Billing Information Card -->
+    <div class="lease-card">
+        <!-- Card Header -->
+        <div class="lease-card-header">
+            <h2 class="lease-card-title">Billing Information</h2>
+            <div class="lease-card-actions">
+                <button class="lease-icon-btn1" id="billing-info-btn">
+                    <img src="./src/icons/info.svg" alt="More">
+                </button>
+                <button class="lease-icon-btn2" id="billing-collapse-btn">
+                    <img src="./src/icons/arrowTop.svg" alt="Collapse">
+                </button>
+            </div>
+        </div>
+
+        <!-- Row 1 -->
+        <div class="lease-row">
+            <div class="lease-field">
+                <span class="lease-label">Billing Name</span>
+                <a href="#" class="lease-value-link">Film Association Group,LLC</a>
+            </div>
+            <div class="lease-field">
+                <span class="lease-label">Billing Address 1</span>
+                <a href="#" class="lease-value-link">Av.Javier Barros Sierra</a>
+            </div>
+            <div class="lease-field">
+                <span class="lease-label">Billing Address 2</span>
+                <span class="lease-value">Suite 540</span>
+            </div>
+            <div class="lease-field">
+                <span class="lease-label">Billing Contact</span>
+                <span class="lease-value">Keary Turner</span>
+            </div>
+            <div class="lease-field">
+                <span class="lease-label">Billing Phone #</span>
+                <span class="lease-value">201-705-140</span>
+            </div>
+            <div class="lease-field">
+                <span class="lease-label">Billing Fax#</span>
+                <span class="lease-value">915.960.4825</span>
+            </div>
+        </div>
+
+        <!-- Row 2 -->
+        <div class="lease-row">
+            <div class="lease-field">
+                <span class="lease-label">Attention</span>
+                <span class="lease-value">Legal Department</span>
+            </div>
+            <div class="lease-field">
+                <span class="lease-label">Email</span>
+                <span class="lease-value">filmassociation@gmail.com</span>
+            </div>
+            <div class="lease-field">
+                <span class="lease-label">City</span>
+                <span class="lease-value">Mexico City</span>
+            </div>
+            <div class="lease-field">
+                <span class="lease-label">State</span>
+                <span class="lease-value">Col.Santa Fe</span>
+            </div>
+            <div class="lease-field">
+                <span class="lease-label">Zip Code</span>
+                <span class="lease-value">01210</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contacts Card -->
+    <div class="lease-card">
+        <!-- Card Header -->
+        <div class="lease-card-header">
+            <h2 class="lease-card-title">Contacts</h2>
+            <div class="lease-card-actions">
+                <button class="lease-icon-btn1" id="contacts-info-btn">
+                    <img src="./src/icons/info.svg" alt="More">
+                </button>
+                <button class="lease-icon-btn2" id="contacts-grid-btn">
+                    <img src="./src/icons/grid.svg" alt="Grid" class="grid-icon">
+                </button>
+                <button class="lease-icon-btn2" id="contacts-collapse-btn">
+                    <img src="./src/icons/arrowTop.svg" alt="Collapse">
+                </button>
+            </div>
+        </div>
+
+        <!-- Table -->
+        <div class="activity-table-wrapper">
+            <table class="activity-table">
+                <thead>
+                    <tr class="activity-table-header">
+                        <th class="col-filter">
+                            <img src="./src/icons/filter.svg" alt="Filter" class="filter-icon">
+                        </th>
+                        <th class="col-checkbox"><input type="checkbox"></th>
+                        <th>Company Name <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
+                        <th>Company Name 2 <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
+                        <th>Full Address <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
+                        <th>Address 1 <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
+                        <th>Address 2 <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
+                        <th>City <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
+                        <th>State <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
+                        <th>ZIP Code <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
+                        <th>Country <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
+                        <th>Contact Name <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="col-filter"></td>
+                        <td class="col-checkbox"><input type="checkbox"></td>
+                        <td>CB Theatre Expe..</td>
+                        <td></td>
+                        <td>Av.Javier Barr...</td>
+                        <td>Av.Javier Barr...</td>
+                        <td>Av.Javier Barr...</td>
+                        <td>Mexico City</td>
+                        <td>Cool Santa Fe</td>
+                        <td>01210</td>
+                        <td>Mexico</td>
+                        <td></td>
+                    </tr>
+                    <tr class="activity-table-bg">
+                        <td class="col-filter"></td>
+                        <td class="col-checkbox"><input type="checkbox"></td>
+                        <td>CB Theatre Expe..</td>
+                        <td></td>
+                        <td>Av.Javier Barr...</td>
+                        <td>Av.Javier Barr...</td>
+                        <td>Av.Javier Barr...</td>
+                        <td>Miami</td>
+                        <td>FL</td>
+                        <td>33130</td>
+                        <td>US</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td class="col-filter"></td>
+                        <td class="col-checkbox"><input type="checkbox"></td>
+                        <td>CB Theatre Expe..</td>
+                        <td></td>
+                        <td>Av.Javier Barr...</td>
+                        <td>Av.Javier Barr...</td>
+                        <td>Av.Javier Barr...</td>
+                        <td>New York</td>
+                        <td>NY</td>
+                        <td>10022</td>
+                        <td>US</td>
+                        <td>Deborah Goldman..</td>
+                    </tr>
+                    <tr class="activity-table-bg">
+                        <td class="col-filter"></td>
+                        <td class="col-checkbox"><input type="checkbox"></td>
+                        <td>CB Theatre Expe..</td>
+                        <td></td>
+                        <td>Av.Javier Barr...</td>
+                        <td>Av.Javier Barr...</td>
+                        <td>Av.Javier Barr...</td>
+                        <td>Philadelphia</td>
+                        <td>PA</td>
+                        <td>19102</td>
+                        <td>US</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td class="col-filter"></td>
+                        <td class="col-checkbox"><input type="checkbox"></td>
+                        <td>CB Theatre Expe..</td>
+                        <td></td>
+                        <td>Av.Javier Barr...</td>
+                        <td>Av.Javier Barr...</td>
+                        <td>Av.Javier Barr...</td>
+                        <td>Jenkintown</td>
+                        <td>PA</td>
+                        <td>19046</td>
+                        <td>US</td>
+                        <td></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Lease Activity Log Card -->
+    <div class="lease-card" style="margin-bottom: 80px">
+        <!-- Card Header -->
+        <div class="lease-card-header">
+            <h2 class="lease-card-title">Lease Activity Log</h2>
+            <div class="lease-card-actions">
+                <button class="lease-icon-btn1" id="log-info-btn">
+                    <img src="./src/icons/info.svg" alt="More">
+                </button>
+                <button class="lease-icon-btn2" id="log-grid-btn">
+                    <img src="./src/icons/grid.svg" alt="Grid" class="grid-icon">
+                </button>
+                <button class="lease-icon-btn2" id="log-collapse-btn">
+                    <img src="./src/icons/arrowTop.svg" alt="Collapse">
+                </button>
+            </div>
+        </div>
+
+        <!-- Table -->
+        <div class="activity-table-wrapper">
+            <table class="activity-table">
+                <thead>
+                    <tr class="activity-table-header">
+                        <th class="col-filter">
+                        </th>
+                        <th class="col-checkbox"><input type="checkbox"></th>
+                        <th>Expand / Collapse <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
+                        <th>Request ID <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
+                        <th>Received On <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
+                        <th>Process <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
+                        <th>Process Status <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
+                        <th>Workflow Track <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
+                        <th>Delivery Date <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
+                        <th>Original Delivery Date <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
+                        <th>Actions <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="col-filter"><img src="./src/icons/arrowDown.svg" class="expand-icon" alt="Expand">
+                        </td>
+                        <td class="col-checkbox"><input type="checkbox"></td>
+                        <td><a href="#" class="lease-value-link">Notice to Tenant</a></td>
+                        <td>Av.Javier Barr...</td>
+                        <td>Av.Javier Barr...</td>
+                        <td>Av.Javier Barr...</td>
+                        <td>Av.Javier Barr...</td>
+                        <td>Mexico City</td>
+                        <td>Cool Santa Fe</td>
+                        <td>01210</td>
+                        <td class="actions-cell">
+                            <img src="./src/icons/edit.svg" class="action-icon" alt="Edit">
+                            <img src="./src/icons/delete.svg" class="action-icon" alt="Delete">
+                        </td>
+                    </tr>
+                    <tr class="activity-table-bg">
+                        <td class="col-filter"><img src="./src/icons/arrowDown.svg" class="expand-icon" alt="Expand">
+                        </td>
+                        <td class="col-checkbox"><input type="checkbox"></td>
+                        <td>CB Theatre Expe...</td>
+                        <td>Av.Javier Barr...</td>
+                        <td>Av.Javier Barr...</td>
+                        <td>Av.Javier Barr...</td>
+                        <td>Av.Javier Barr...</td>
+                        <td>Mexico City</td>
+                        <td>Cool Santa Fe</td>
+                        <td>01210</td>
+                        <td class="actions-cell">
+                            <img src="./src/icons/edit.svg" class="action-icon" alt="Edit">
+                            <img src="./src/icons/delete.svg" class="action-icon" alt="Delete">
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>
