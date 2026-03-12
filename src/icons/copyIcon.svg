@@ -1,0 +1,42 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="40" height="40" rx="4" fill="white"/>
+<path d="M20.6445 31H12.4375C10.542 31 9 29.458 9 27.5625V15.918C9 14.0225 10.542 12.4805 12.4375 12.4805H20.6445C22.54 12.4805 24.082 14.0225 24.082 15.918V27.5625C24.082 29.458 22.54 31 20.6445 31ZM12.4375 14.1992C11.4898 14.1992 10.7188 14.9703 10.7188 15.918V27.5625C10.7188 28.5102 11.4898 29.2812 12.4375 29.2812H20.6445C21.5922 29.2812 22.3633 28.5102 22.3633 27.5625V15.918C22.3633 14.9703 21.5922 14.1992 20.6445 14.1992H12.4375ZM27.5195 25.4141V12.4375C27.5195 10.542 25.9775 9 24.082 9H14.543C14.0683 9 13.6836 9.3847 13.6836 9.85938C13.6836 10.3341 14.0683 10.7188 14.543 10.7188H24.082C25.0297 10.7188 25.8008 11.4898 25.8008 12.4375V25.4141C25.8008 25.8887 26.1855 26.2734 26.6602 26.2734C27.1348 26.2734 27.5195 25.8887 27.5195 25.4141Z" fill="#0D47A1"/>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</svg>

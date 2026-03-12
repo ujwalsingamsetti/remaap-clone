@@ -1,0 +1,42 @@
+<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M18.5754 4.1809L14.4895 0.167852C14.3799 0.0602477 14.2324 -2.74361e-05 14.0788 9.3686e-09L3.74875 9.3686e-09C2.54336 9.3686e-09 1.5625 0.980664 1.5625 2.18629V17.8137C1.5625 19.0192 2.54316 20 3.74879 20H16.5645C17.7699 20 18.7507 19.0193 18.7507 17.8137V4.59898C18.7508 4.52114 18.7352 4.44408 18.7051 4.37229C18.675 4.30051 18.6309 4.23545 18.5754 4.1809H18.5754ZM14.6648 1.98273L16.732 4.01305H14.8511C14.8017 4.01297 14.7543 3.99332 14.7194 3.95839C14.6845 3.92346 14.6648 3.87611 14.6648 3.82672V1.98273ZM16.5645 18.8281H3.74879C3.18953 18.8281 2.73438 18.3731 2.73438 17.8137V2.18633C2.73438 1.62691 3.18938 1.17188 3.74879 1.17188H13.493V3.82676C13.493 4.57566 14.1023 5.18496 14.8512 5.18496H17.5789V17.8137C17.5789 18.373 17.1239 18.8281 16.5645 18.8281L16.5645 18.8281Z" fill="black"/>
+<path d="M14.2248 9.29688H5.96484C5.64121 9.29688 5.37891 9.55918 5.37891 9.88281C5.37891 10.2064 5.64121 10.4688 5.96484 10.4688H14.2248C14.5484 10.4688 14.8107 10.2064 14.8107 9.88281C14.8107 9.55918 14.5484 9.29688 14.2248 9.29688ZM5.96488 12.8125H12.6998C13.0235 12.8125 13.2857 12.5502 13.2857 12.2266C13.2857 11.9029 13.0235 11.6406 12.6998 11.6406H5.96488C5.64125 11.6406 5.37895 11.9029 5.37895 12.2266C5.37895 12.5502 5.64125 12.8125 5.96488 12.8125ZM13.5123 13.9844H5.96488C5.64125 13.9844 5.37895 14.2467 5.37895 14.5703C5.37895 14.8939 5.64125 15.1562 5.96488 15.1562H13.5123C13.8358 15.1562 14.0983 14.8939 14.0983 14.5703C14.0983 14.2467 13.8358 13.9844 13.5123 13.9844Z" fill="black"/>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</svg>

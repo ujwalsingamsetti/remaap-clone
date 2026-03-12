@@ -78,8 +78,8 @@ RIGHT NAVIGATION
 }
 
 .nav-heading {
-    font-size: 18px;
-    font-weight: 500;
+    font-size: 15px;
+    font-weight: 700;
     color: #0D47A2;
     letter-spacing: 0.3px;
     padding-right: 28px;
@@ -183,6 +183,73 @@ DROPDOWN ARROW
 
     margin-left: 4px;
 
+    transition: transform 0.25s ease;
+
+}
+
+.profile-wrapper.open .profile::after {
+    transform: rotate(180deg);
+}
+
+
+/* ================================
+   PROFILE DROPDOWN
+================================ */
+
+.profile-wrapper {
+    position: relative;
+}
+
+.profile-dropdown {
+    position: absolute;
+    top: calc(100% + 14px);
+    right: 0;
+    width: 220px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.14), 0 2px 8px rgba(0, 0, 0, 0.06);
+    z-index: 999;
+    overflow: hidden;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-8px);
+    transition: opacity 0.25s ease, visibility 0.25s ease, transform 0.25s ease;
+}
+
+.profile-dropdown.open {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.profile-dropdown-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 20px 24px;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+    border-bottom: 1px dotted #d1d5db;
+}
+
+.profile-dropdown-item:last-child {
+    border-bottom: none;
+}
+
+.profile-dropdown-item:hover {
+    background-color: #F5F8FF;
+}
+
+.profile-dropdown-icon {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+
+.profile-dropdown-item span {
+    font-size: 14px;
+    font-weight: 500;
+    color: #1a1a1a;
 }
 
 
@@ -453,6 +520,85 @@ SUB-HEADER TOOLBAR
 
 
 /* ================================
+   MAIN MENU DROPDOWN
+================================ */
+
+.main-menu-wrapper {
+    position: relative;
+}
+
+.main-menu-dropdown {
+    position: absolute;
+    top: calc(100% + 10px);
+    right: 0;
+    width: 240px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.14), 0 2px 8px rgba(0, 0, 0, 0.06);
+    z-index: 999;
+    overflow: hidden;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-8px);
+    transition: opacity 0.25s ease, visibility 0.25s ease, transform 0.25s ease;
+}
+
+.main-menu-dropdown.open {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.main-menu-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 24px;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.main-menu-item:last-child {
+    border-bottom: none;
+}
+
+.main-menu-item:hover {
+    background-color: #F5F8FF;
+}
+
+.main-menu-item-left {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.main-menu-icon {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+.main-menu-item-left span {
+    font-size: 16px;
+    font-weight: 500;
+    color: #1a1a1a;
+}
+
+.main-menu-arrow {
+    width: 18px;
+    height: 18px;
+    opacity: 0.4;
+    transition: opacity 0.15s ease, transform 0.15s ease;
+}
+
+.main-menu-item:hover .main-menu-arrow {
+    opacity: 0.7;
+    transform: translateX(2px);
+}
+
+
+/* ================================
 SECTION TOOLBAR
 ================================ */
 
@@ -507,7 +653,9 @@ SECTION TOOLBAR
     display: flex;
     align-items: center;
     gap: 6px;
-    width: 120px;
+    padding: 0 10px;
+    width: auto;
+    white-space: nowrap;
 }
 
 .collapse-all-btn img {
@@ -576,6 +724,86 @@ LEASE INFORMATION CARD
     margin-left: 8px;
 }
 
+.lease-icon-btn-blue {
+    width: 30px;
+    height: 30px;
+    border: none;
+    border-radius: 4px;
+    background: #0D47A2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    margin-left: 8px;
+}
+
+.lease-bare-btn {
+    border: none;
+    background: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    margin-left: 8px;
+    padding: 0;
+}
+
+.lease-bare-btn img {
+    width: 18px;
+    height: 18px;
+}
+
+.shadow-btn {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.12);
+    border: 1px solid #f3f4f6;
+    transition: all 0.2s ease;
+    position: relative;
+}
+
+.shadow-btn:hover {
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.18);
+    border-color: #0D47A2;
+    transform: translateY(-1px);
+}
+
+.lease-icon-btn-blue.shadow-btn:hover {
+    background: #093883; /* Slightly darker blue for the close button */
+}
+
+/* Tooltip for expanded buttons */
+.shadow-btn:hover::after {
+    content: attr(data-name);
+    position: absolute;
+    bottom: 120%; /* Position above the button */
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #0D47A2;
+    color: #ffffff;
+    padding: 6px 10px;
+    border-radius: 4px;
+    font-size: 11px;
+    white-space: nowrap;
+    opacity: 1;
+    pointer-events: none;
+    z-index: 10;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+/* Small triangle pointer for tooltip */
+.shadow-btn:hover::before {
+    content: '';
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    border-width: 5px;
+    border-style: solid;
+    border-color: #0D47A2 transparent transparent transparent;
+    opacity: 1;
+    pointer-events: none;
+    z-index: 10;
+}
+
 .lease-icon-btn img {
     width: 18px;
     height: 18px;
@@ -596,6 +824,78 @@ LEASE INFORMATION CARD
     display: flex;
     flex-direction: column;
     gap: 6px;
+}
+
+/* --- Activity Grid View --- */
+.activity-grid-wrapper {
+    padding: 24px;
+}
+
+.grid-card-record {
+    padding-bottom: 24px;
+    border-bottom: 1px solid #E5E7EB;
+}
+
+.grid-card-record:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.grid-global-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 4px;
+    margin-bottom: 16px;
+}
+
+.grid-card-body {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    margin-top: 16px;
+}
+
+.grid-card-row {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 20px;
+}
+
+.grid-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.grid-label {
+    font-size: 11px;
+    font-weight: 700;
+    color: #000000;
+}
+
+.grid-value {
+    font-size: 12px;
+    font-weight: 400;
+    color: #636363;
+}
+
+.mt-3 {
+    margin-top: 12px;
+}
+
+/* --- Collapsed State --- */
+
+.lease-card.collapsed > *:not(.lease-card-header) {
+    display: none !important;
+}
+
+.lease-card.collapsed .lease-card-header {
+    border-bottom: none;
+    padding: 24px 20px 20px 20px;
+}
+
+.lease-card.collapsed .lease-card-title {
+    font-weight: 700;
 }
 
 .lease-label {
@@ -652,8 +952,30 @@ LEASE ACTIVITY TABLE
 
 .activity-table-wrapper {
     overflow-x: auto;
-    padding: 0;
+    overflow-y: auto;
+    max-height: 400px;
+    padding: 0 0 8px 0; /* extra padding to prevent scrollbar overlapping */
     margin-top: 10px;
+}
+
+/* Custom Horizontal and Vertical Scrollbar for Table */
+.activity-table-wrapper::-webkit-scrollbar {
+    height: 8px; /* Horizontal scrollbar thickness */
+    width: 6px;  /* Vertical scrollbar thickness */
+}
+
+.activity-table-wrapper::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+}
+
+.activity-table-wrapper::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 4px;
+}
+
+.activity-table-wrapper::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
 }
 
 .activity-table {
@@ -669,7 +991,7 @@ LEASE ACTIVITY TABLE
 }
 
 .activity-table thead th {
-    padding: 10px 12px;
+    padding: 14px 32px;
     text-align: left;
     font-size: 11px;
     font-weight: 500;
@@ -678,13 +1000,18 @@ LEASE ACTIVITY TABLE
 }
 
 .activity-table tbody td {
-    padding: 12px 12px;
+    padding: 16px 32px;
     text-align: left;
     font-size: 12px;
     font-weight: 400;
     color: #636363;
     white-space: nowrap;
 
+}
+
+.activity-table tbody tr:hover {
+    background-color: #CCE7FF;
+    cursor: pointer;
 }
 
 .activity-table-bg {
@@ -737,4 +1064,192 @@ LEASE ACTIVITY TABLE
     width: 18px;
     height: 18px;
     cursor: pointer;
+}
+
+/* ================================
+   SECTIONS POPUP
+================================ */
+
+.sections-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.35);
+    z-index: 1000;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+
+.sections-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.sections-popup {
+    width: 94%;
+    max-width: 1380px;
+    height: 580px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 12px 48px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    transform: translateY(-10px);
+    transition: transform 0.25s ease;
+    overflow: hidden;
+}
+
+.sections-overlay.active .sections-popup {
+    transform: translateY(0);
+}
+
+/* --- Popup Header (Search + Close) --- */
+
+.sections-popup-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px 20px 14px 20px;
+    border-bottom: 1px solid #e5e7eb;
+    flex-shrink: 0;
+    position: relative;
+}
+
+.sections-popup-search {
+    display: flex;
+    align-items: center;
+    border: 1.5px solid #8B96AA;
+    border-radius: 6px;
+    padding: 0 12px;
+    height: 36px;
+    background-color: #ffffff;
+    width: 420px;
+    max-width: 50%;
+    transition: border-color 0.2s ease;
+}
+
+.sections-popup-search:focus-within {
+    border-color: #0D47A2;
+}
+
+.sections-search-icon {
+    width: 20px;
+    height: 20px;
+    margin-right: 8px;
+    opacity: 0.5;
+}
+
+.sections-search-input {
+    border: none;
+    outline: none;
+    font-size: 13px;
+    font-family: "Roboto", sans-serif;
+    color: #374151;
+    flex: 1;
+    background: transparent;
+}
+
+.sections-search-input::placeholder {
+    color: #9ca3af;
+}
+
+.sections-popup-close {
+    width: 34px;
+    height: 34px;
+    border: 1.5px solid #8B96AA;
+    border-radius: 4px;
+    background: transparent;
+    font-size: 22px;
+    color: #6b7280;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.15s ease, color 0.15s ease;
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.sections-popup-close:hover {
+    background-color: #f3f4f6;
+    color: #111827;
+}
+
+/* --- Popup Body (Multi-Column) --- */
+
+.sections-popup-body {
+    overflow-y: auto;
+    padding: 16px 28px 20px 28px;
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    column-gap: 24px;
+}
+
+.sections-column {
+    display: flex;
+    flex-direction: column;
+}
+
+.sections-popup-body::-webkit-scrollbar {
+    width: 5px;
+}
+
+.sections-popup-body::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.sections-popup-body::-webkit-scrollbar-thumb {
+    background-color: #cbd5e1;
+    border-radius: 10px;
+}
+
+/* --- Letter Groups --- */
+
+.sections-letter-group {
+    break-inside: avoid;
+    margin-bottom: 6px;
+    page-break-inside: avoid;
+}
+
+.sections-letter {
+    font-size: 18px;
+    font-weight: 500;
+    color: #0D47A2;
+    padding: 12px 0 6px 0;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.sections-item {
+    font-size: 13px;
+    font-weight: 400;
+    color: #374151;
+    padding: 6px 12px 6px 8px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    list-style: disc;
+    display: list-item;
+    margin-left: 16px;
+    margin-bottom: 4px;
+    margin-top: 4px;
+    border-radius: 6px;
+    border: 1.5px solid transparent;
+}
+
+.sections-item:hover {
+    color: #484848;
+    font-weight: 700;
+    background-color: #E3F2FD;
+    border-color: #0D47A2;
 }

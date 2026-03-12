@@ -40,9 +40,39 @@
                 <span>Reports In Queue</span>
             </div>
 
-            <div class="profile">
-                <img src="./src/icons/profile.png" class="avatar">
-                <span class="username">Brian Storme</span>
+            <div class="profile-wrapper" id="profile-wrapper">
+                <div class="profile" id="profile-btn">
+                    <img src="./src/icons/profile.png" class="avatar">
+                    <span class="username">Brian Storme</span>
+                </div>
+
+                <!-- Profile Dropdown -->
+                <div class="profile-dropdown" id="profile-dropdown">
+                    <div class="profile-dropdown-item" id="profile-my-profile">
+                        <img src="./src/icons/myProfile.svg" alt="My Profile" class="profile-dropdown-icon">
+                        <span>My Profile</span>
+                    </div>
+                    <div class="profile-dropdown-item" id="profile-about">
+                        <img src="./src/icons/aboutRemaap.svg" alt="About REmaap" class="profile-dropdown-icon">
+                        <span>About REmaap</span>
+                    </div>
+                    <div class="profile-dropdown-item" id="profile-timezone">
+                        <img src="./src/icons/ISTicon.svg" alt="Time Zone" class="profile-dropdown-icon">
+                        <span>Current Time Zone : IST</span>
+                    </div>
+                    <div class="profile-dropdown-item" id="profile-help">
+                        <img src="./src/icons/helpIcon.svg" alt="Help" class="profile-dropdown-icon">
+                        <span>Help</span>
+                    </div>
+                    <div class="profile-dropdown-item" id="profile-role">
+                        <img src="./src/icons/roleIcon.svg" alt="Role" class="profile-dropdown-icon">
+                        <span>Role : ReadOnlyAccess</span>
+                    </div>
+                    <div class="profile-dropdown-item" id="profile-logout">
+                        <img src="./src/icons/logOutIcon.svg" alt="Log Out" class="profile-dropdown-icon">
+                        <span>Log Out</span>
+                    </div>
+                </div>
             </div>
         </div>
     </nav>
@@ -83,9 +113,43 @@
                 Add Record <icon class="icon-add"><img src="./src/icons/add.svg" alt="Next"></icon>
             </button>
 
-            <button class="menu-btn" id="menu-btn">
-                <img src="./src/icons/menu.svg" alt="Menu">
-            </button>
+            <div class="main-menu-wrapper" id="main-menu-wrapper">
+                <button class="menu-btn" id="menu-btn">
+                    <img src="./src/icons/menu.svg" alt="Menu">
+                </button>
+
+                <!-- Main Menu Dropdown -->
+                <div class="main-menu-dropdown" id="main-menu-dropdown">
+                    <div class="main-menu-item" id="menu-item-reports">
+                        <div class="main-menu-item-left">
+                            <img src="./src/icons/report.svg" alt="Reports" class="main-menu-icon">
+                            <span>Reports</span>
+                        </div>
+                        <img src="./src/icons/menuRightArrow.svg" alt=">" class="main-menu-arrow">
+                    </div>
+                    <div class="main-menu-item" id="menu-item-lease-ai">
+                        <div class="main-menu-item-left">
+                            <img src="./src/icons/leaseAiIcon.svg" alt="Lease AI" class="main-menu-icon">
+                            <span>Lease AI</span>
+                        </div>
+                        <img src="./src/icons/menuRightArrow.svg" alt=">" class="main-menu-arrow">
+                    </div>
+                    <div class="main-menu-item" id="menu-item-ask-me">
+                        <div class="main-menu-item-left">
+                            <img src="./src/icons/askMeIcon.svg" alt="Ask Me" class="main-menu-icon">
+                            <span>Ask Me</span>
+                        </div>
+                        <img src="./src/icons/menuRightArrow.svg" alt=">" class="main-menu-arrow">
+                    </div>
+                    <div class="main-menu-item" id="menu-item-record-feedback">
+                        <div class="main-menu-item-left">
+                            <img src="./src/icons/recordFeedbackIcon.svg" alt="Record Feedback" class="main-menu-icon">
+                            <span>Record Feedback</span>
+                        </div>
+                        <img src="./src/icons/menuRightArrow.svg" alt=">" class="main-menu-arrow">
+                    </div>
+                </div>
+            </div>
         </div>
     </div>
 
@@ -106,13 +170,31 @@
         <!-- Card Header -->
         <div class="lease-card-header">
             <h2 class="lease-card-title">Lease Information</h2>
-            <div class="lease-card-actions">
-                <button class="lease-icon-btn1" id="lease-info-btn">
-                    <img src="./src/icons/info.svg" alt="More">
-                </button>
-                <button class="lease-icon-btn2" id="lease-collapse-btn">
-                    <img src="./src/icons/arrowTop.svg" alt="Collapse">
-                </button>
+            <div class="lease-card-actions-wrap" style="display: flex; align-items: center;">
+                <div class="lease-card-actions" id="lease-actions-expanded" style="display: none;">
+                    <button class="lease-icon-btn2 shadow-btn" data-name="Add"><img src="./src/icons/plusIcon.svg"
+                            alt="Add"></button>
+                    <button class="lease-icon-btn2 shadow-btn" data-name="AI"><img src="./src/icons/aiIcon.svg"
+                            alt="AI"></button>
+                    <button class="lease-icon-btn2 shadow-btn" data-name="Copy"><img src="./src/icons/copyIcon.svg"
+                            alt="Copy"></button>
+                    <button class="lease-icon-btn2 shadow-btn" data-name="Edit"><img src="./src/icons/editIcon.svg"
+                            alt="Edit"></button>
+                    <button class="lease-icon-btn2 shadow-btn" data-name="Delete"><img src="./src/icons/delete.svg"
+                            alt="Delete"></button>
+                    <button class="lease-icon-btn2 shadow-btn" data-name="Excel"><img src="./src/icons/xlsIcon.svg"
+                            alt="Excel"></button>
+                    <button class="lease-icon-btn-blue shadow-btn" id="lease-close-expanded-btn" data-name="Close"><img
+                            src="./src/icons/cancelIcon.svg" alt="Close"></button>
+                </div>
+                <div class="lease-card-actions" id="lease-actions-default">
+                    <button class="lease-icon-btn1" id="lease-info-btn">
+                        <img src="./src/icons/info.svg" alt="More">
+                    </button>
+                    <button class="lease-icon-btn2" id="lease-collapse-btn">
+                        <img src="./src/icons/arrowTop.svg" alt="Collapse">
+                    </button>
+                </div>
             </div>
         </div>
 
@@ -182,23 +264,58 @@
     <!-- Lease Activity Card -->
     <div class="lease-card">
         <!-- Card Header -->
-        <div class="lease-card-header">
+        <div class="lease-card-header" style="align-items: flex-start;">
             <h2 class="lease-card-title">Lease Activity</h2>
-            <div class="lease-card-actions">
-                <button class="lease-icon-btn1" id="activity-info-btn">
-                    <img src="./src/icons/info.svg" alt="More">
-                </button>
-                <button class="lease-icon-btn2" id="activity-grid-btn">
-                    <img src="./src/icons/grid.svg" alt="Grid" class="grid-icon">
-                </button>
-                <button class="lease-icon-btn2" id="activity-collapse-btn">
-                    <img src="./src/icons/arrowTop.svg" alt="Collapse">
-                </button>
+            <div class="lease-card-actions-wrap"
+                style="display: flex; align-items: flex-end; flex-direction: column; gap: 12px;">
+                <div style="display: flex; align-items: center;">
+                    <div class="lease-card-actions" id="activity-actions-expanded" style="display: none;">
+                        <button class="lease-icon-btn2 shadow-btn" data-name="Add"><img src="./src/icons/plusIcon.svg"
+                                alt="Add"></button>
+                        <button class="lease-icon-btn2 shadow-btn" data-name="AI"><img src="./src/icons/aiIcon.svg"
+                                alt="AI"></button>
+                        <button class="lease-icon-btn2 shadow-btn" data-name="Copy" id="activity-expanded-copy"><img
+                                src="./src/icons/copyIcon.svg" alt="Copy"></button>
+                        <button class="lease-icon-btn2 shadow-btn" data-name="Edit" id="activity-expanded-edit"><img
+                                src="./src/icons/editIcon.svg" alt="Edit"></button>
+                        <button class="lease-icon-btn2 shadow-btn" data-name="Delete" id="activity-expanded-delete"><img
+                                src="./src/icons/deleteLease.svg" alt="Delete"></button>
+                        <button class="lease-icon-btn2 shadow-btn" data-name="Excel"><img src="./src/icons/xlsIcon.svg"
+                                alt="Excel"></button>
+                        <button class="lease-icon-btn-blue shadow-btn" id="activity-close-expanded-btn"
+                            data-name="Close"><img src="./src/icons/cancelIcon.svg" alt="Close"></button>
+                    </div>
+                    <div class="lease-card-actions" id="activity-actions-default">
+                        <button class="lease-icon-btn1" id="activity-info-btn">
+                            <img src="./src/icons/info.svg" alt="More">
+                        </button>
+                        <button class="lease-icon-btn2" id="activity-grid-btn">
+                            <img src="./src/icons/grid.svg" alt="Grid" class="grid-icon">
+                        </button>
+                        <button class="lease-icon-btn2" id="activity-collapse-btn">
+                            <img src="./src/icons/arrowTop.svg" alt="Collapse">
+                        </button>
+                    </div>
+                </div>
+
+                <!-- actions specific to the grid view -->
+                <div class="grid-global-actions" id="activity-grid-actions" style="display: none;">
+                    <button class="lease-bare-btn" data-name="Edit" title="Edit">
+                        <img src="./src/icons/editLease.svg" alt="Edit">
+                    </button>
+                    <button class="lease-bare-btn" data-name="Delete" title="Delete">
+                        <img src="./src/icons/deleteLease.svg" alt="Delete">
+                    </button>
+                    <button class="lease-bare-btn" data-name="Copy" title="Copy">
+                        <img src="./src/icons/copyLease.svg" alt="Copy">
+                    </button>
+                </div>
             </div>
         </div>
 
         <!-- Table -->
-        <div class="activity-table-wrapper">
+        <!-- Table View -->
+        <div class="activity-table-wrapper" id="activity-table-view">
             <table class="activity-table">
                 <thead>
                     <tr class="activity-table-header">
@@ -207,6 +324,11 @@
                         </th>
                         <th class="col-checkbox"><input type="checkbox" id="select-all"></th>
                         <th>Activity Name <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
+                        <th>Activity Name <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
+                        <th>Activity Name <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
+                        <th>Activity Name <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
+                        <th>Activity Name <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
+                        <th>Activity Name <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
                         <th>Activity Sequence <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
                         <th>MRI Lease ID <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
                         <th>Suite ID <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
@@ -214,7 +336,12 @@
                         <th>Lease Begin Date <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
                         <th>Lease Expiration <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
                         <th>Request Type <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
-                        <th>Request Received Date <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
+                        <th>Request Type <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
+                        <th>Request Type <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
+                        <th>Request Type <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
+                        <th>Request Type <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
+                        <th>Request Type <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
+                        <th>Request Type <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
                     </tr>
                 </thead>
                 <tbody>
@@ -223,16 +350,70 @@
                         <td class="col-checkbox"><input type="checkbox"></td>
                         <td>Amendment</td>
                         <td>1</td>
-                        <td>Av.Javier Barr...</td>
-                        <td>Av.Javier Barr...</td>
+                        <td>Av.Javier Barret</td>
+                        <td>Av.Javier Barre</td>
+                        <td>Av.Javier Barre</td>
                         <td>Mexico City</td>
-                        <td>Cool Santa Fe</td>
+                        <td>Cool Santa Felorida</td>
+                        <td>Av.Javier Barret</td>
+                        <td>Av.Javier Barre</td>
+                        <td>Av.Javier Barre</td>
+                        <td>Mexico City</td>
+                        <td>Cool Santa Felorida</td>
                         <td>01210</td>
-                        <td>Mexico</td>
-                        <td></td>
+                        <td>Mexico City</td>
+                        <td>Cool Santa Felorida</td>
+                        <td>01210</td>
+                        <td>Mexico City</td>
+                        <td>Cool lehqehi3oq iejioqij lorida</td>
+                        <td>01210</td>
                     </tr>
                 </tbody>
             </table>
+        </div>
+
+        <!-- Grid View (Hidden initially) -->
+        <div class="activity-grid-wrapper" id="activity-grid-view" style="display: none;">
+            <div class="grid-card-record">
+                <div class="grid-card-body">
+                    <div class="grid-card-row">
+                        <div class="grid-field">
+                            <span class="grid-label">Activity name</span>
+                            <span class="grid-value">Amendment</span>
+                        </div>
+                        <div class="grid-field">
+                            <span class="grid-label">Activity Sequence</span>
+                            <span class="grid-value">1</span>
+                        </div>
+                        <div class="grid-field">
+                            <span class="grid-label">MRI Lease ID</span>
+                            <span class="grid-value">Av. Javier Barr</span>
+                        </div>
+                        <div class="grid-field">
+                            <span class="grid-label">Is Bookmarked</span>
+                            <span class="grid-value">Av.Javier Barr</span>
+                        </div>
+                        <div class="grid-field">
+                            <span class="grid-label">Number Of Letters</span>
+                            <span class="grid-value">Cool Santa Fee</span>
+                        </div>
+                        <div class="grid-field">
+                            <span class="grid-label">Expected Delivery Date</span>
+                            <span class="grid-value">25/01/2024</span>
+                        </div>
+                    </div>
+                    <div class="grid-card-row mt-3">
+                        <div class="grid-field">
+                            <span class="grid-label">Internal Proposed Delivery Date</span>
+                            <span class="grid-value">01/01/2024</span>
+                        </div>
+                        <div class="grid-field">
+                            <span class="grid-label">Proposed Delivery Date</span>
+                            <span class="grid-value">01/01/2024</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
     </div>
 
@@ -241,13 +422,31 @@
         <!-- Card Header -->
         <div class="lease-card-header">
             <h2 class="lease-card-title">Billing Information</h2>
-            <div class="lease-card-actions">
-                <button class="lease-icon-btn1" id="billing-info-btn">
-                    <img src="./src/icons/info.svg" alt="More">
-                </button>
-                <button class="lease-icon-btn2" id="billing-collapse-btn">
-                    <img src="./src/icons/arrowTop.svg" alt="Collapse">
-                </button>
+            <div class="lease-card-actions-wrap" style="display: flex; align-items: center;">
+                <div class="lease-card-actions" id="billing-actions-expanded" style="display: none;">
+                    <button class="lease-icon-btn2 shadow-btn" data-name="Add"><img src="./src/icons/plusIcon.svg"
+                            alt="Add"></button>
+                    <button class="lease-icon-btn2 shadow-btn" data-name="AI"><img src="./src/icons/aiIcon.svg"
+                            alt="AI"></button>
+                    <button class="lease-icon-btn2 shadow-btn" data-name="Copy"><img src="./src/icons/copyIcon.svg"
+                            alt="Copy"></button>
+                    <button class="lease-icon-btn2 shadow-btn" data-name="Edit"><img src="./src/icons/editIcon.svg"
+                            alt="Edit"></button>
+                    <button class="lease-icon-btn2 shadow-btn" data-name="Delete"><img src="./src/icons/delete.svg"
+                            alt="Delete"></button>
+                    <button class="lease-icon-btn2 shadow-btn" data-name="Excel"><img src="./src/icons/xlsIcon.svg"
+                            alt="Excel"></button>
+                    <button class="lease-icon-btn-blue shadow-btn" id="billing-close-expanded-btn"
+                        data-name="Close"><img src="./src/icons/cancelIcon.svg" alt="Close"></button>
+                </div>
+                <div class="lease-card-actions" id="billing-actions-default">
+                    <button class="lease-icon-btn1" id="billing-info-btn">
+                        <img src="./src/icons/info.svg" alt="More">
+                    </button>
+                    <button class="lease-icon-btn2" id="billing-collapse-btn">
+                        <img src="./src/icons/arrowTop.svg" alt="Collapse">
+                    </button>
+                </div>
             </div>
         </div>
 
@@ -307,23 +506,49 @@
     <!-- Contacts Card -->
     <div class="lease-card">
         <!-- Card Header -->
-        <div class="lease-card-header">
+        <div class="lease-card-header" style="align-items: flex-start;">
             <h2 class="lease-card-title">Contacts</h2>
-            <div class="lease-card-actions">
-                <button class="lease-icon-btn1" id="contacts-info-btn">
-                    <img src="./src/icons/info.svg" alt="More">
-                </button>
-                <button class="lease-icon-btn2" id="contacts-grid-btn">
-                    <img src="./src/icons/grid.svg" alt="Grid" class="grid-icon">
-                </button>
-                <button class="lease-icon-btn2" id="contacts-collapse-btn">
-                    <img src="./src/icons/arrowTop.svg" alt="Collapse">
-                </button>
+            <div class="lease-card-actions-wrap" style="display: flex; align-items: flex-end; flex-direction: column; gap: 12px;">
+                <div style="display: flex; align-items: center;">
+                    <div class="lease-card-actions" id="contacts-actions-expanded" style="display: none;">
+                        <button class="lease-icon-btn2 shadow-btn" data-name="Add"><img src="./src/icons/plusIcon.svg" alt="Add"></button>
+                        <button class="lease-icon-btn2 shadow-btn" data-name="AI"><img src="./src/icons/aiIcon.svg" alt="AI"></button>
+                        <button class="lease-icon-btn2 shadow-btn" data-name="Copy" id="contacts-expanded-copy"><img src="./src/icons/copyIcon.svg" alt="Copy"></button>
+                        <button class="lease-icon-btn2 shadow-btn" data-name="Edit" id="contacts-expanded-edit"><img src="./src/icons/editIcon.svg" alt="Edit"></button>
+                        <button class="lease-icon-btn2 shadow-btn" data-name="Delete" id="contacts-expanded-delete"><img src="./src/icons/deleteLease.svg" alt="Delete"></button>
+                        <button class="lease-icon-btn2 shadow-btn" data-name="Excel"><img src="./src/icons/xlsIcon.svg" alt="Excel"></button>
+                        <button class="lease-icon-btn-blue shadow-btn" id="contacts-close-expanded-btn" data-name="Close"><img src="./src/icons/cancelIcon.svg" alt="Close"></button>
+                    </div>
+                    <div class="lease-card-actions" id="contacts-actions-default">
+                        <button class="lease-icon-btn1" id="contacts-info-btn">
+                            <img src="./src/icons/info.svg" alt="More">
+                        </button>
+                        <button class="lease-icon-btn2" id="contacts-grid-btn">
+                            <img src="./src/icons/grid.svg" alt="Grid" class="grid-icon">
+                        </button>
+                        <button class="lease-icon-btn2" id="contacts-collapse-btn">
+                            <img src="./src/icons/arrowTop.svg" alt="Collapse">
+                        </button>
+                    </div>
+                </div>
+
+                <!-- actions specific to the grid view -->
+                <div class="grid-global-actions" id="contacts-grid-actions" style="display: none;">
+                    <button class="lease-bare-btn" data-name="Edit" title="Edit">
+                        <img src="./src/icons/editLease.svg" alt="Edit">
+                    </button>
+                    <button class="lease-bare-btn" data-name="Delete" title="Delete">
+                        <img src="./src/icons/deleteLease.svg" alt="Delete">
+                    </button>
+                    <button class="lease-bare-btn" data-name="Copy" title="Copy">
+                        <img src="./src/icons/copyLease.svg" alt="Copy">
+                    </button>
+                </div>
             </div>
         </div>
 
-        <!-- Table -->
-        <div class="activity-table-wrapper">
+        <!-- Table View -->
+        <div class="activity-table-wrapper" id="contacts-table-view">
             <table class="activity-table">
                 <thead>
                     <tr class="activity-table-header">
@@ -341,81 +566,235 @@
                         <th>ZIP Code <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
                         <th>Country <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
                         <th>Contact Name <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
+                        <th>Contact Name <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
+                        <th>Contact Name <img src="./src/icons/sort.svg" class="sort-icon" alt="Sort"></th>
                     </tr>
                 </thead>
                 <tbody>
                     <tr>
                         <td class="col-filter"></td>
                         <td class="col-checkbox"><input type="checkbox"></td>
-                        <td>CB Theatre Expe..</td>
+                        <td>CB Theatre Expert</td>
                         <td></td>
-                        <td>Av.Javier Barr...</td>
-                        <td>Av.Javier Barr...</td>
-                        <td>Av.Javier Barr...</td>
+                        <td>Av.Javier Barret</td>
+                        <td>Av.Javier Barre</td>
+                        <td>Av.Javier Barre</td>
                         <td>Mexico City</td>
-                        <td>Cool Santa Fe</td>
+                        <td>Cool Santa Felorida</td>
                         <td>01210</td>
                         <td>Mexico</td>
-                        <td></td>
-                    </tr>
-                    <tr class="activity-table-bg">
-                        <td class="col-filter"></td>
-                        <td class="col-checkbox"><input type="checkbox"></td>
-                        <td>CB Theatre Expe..</td>
-                        <td></td>
-                        <td>Av.Javier Barr...</td>
-                        <td>Av.Javier Barr...</td>
-                        <td>Av.Javier Barr...</td>
-                        <td>Miami</td>
-                        <td>FL</td>
-                        <td>33130</td>
-                        <td>US</td>
-                        <td></td>
-                    </tr>
-                    <tr>
-                        <td class="col-filter"></td>
-                        <td class="col-checkbox"><input type="checkbox"></td>
-                        <td>CB Theatre Expe..</td>
-                        <td></td>
-                        <td>Av.Javier Barr...</td>
-                        <td>Av.Javier Barr...</td>
-                        <td>Av.Javier Barr...</td>
-                        <td>New York</td>
-                        <td>NY</td>
-                        <td>10022</td>
-                        <td>US</td>
+                        <td>Deborah Goldman..</td>
+                        <td>Mexico</td>
                         <td>Deborah Goldman..</td>
                     </tr>
                     <tr class="activity-table-bg">
                         <td class="col-filter"></td>
                         <td class="col-checkbox"><input type="checkbox"></td>
-                        <td>CB Theatre Expe..</td>
+                        <td>CB Theatre Expert</td>
                         <td></td>
-                        <td>Av.Javier Barr...</td>
-                        <td>Av.Javier Barr...</td>
-                        <td>Av.Javier Barr...</td>
-                        <td>Philadelphia</td>
-                        <td>PA</td>
-                        <td>19102</td>
-                        <td>US</td>
-                        <td></td>
+                        <td>Av.Javier Barret</td>
+                        <td>Av.Javier Barre</td>
+                        <td>Av.Javier Barre</td>
+                        <td>Mexico City</td>
+                        <td>Cool Santa Felorida</td>
+                        <td>01210</td>
+                        <td>Mexico</td>
+                        <td>Deborah Goldman..</td>
+                        <td>Mexico</td>
+                        <td>Deborah Goldman..</td>
                     </tr>
                     <tr>
                         <td class="col-filter"></td>
                         <td class="col-checkbox"><input type="checkbox"></td>
-                        <td>CB Theatre Expe..</td>
+                        <td>CB Theatre Expert</td>
                         <td></td>
-                        <td>Av.Javier Barr...</td>
-                        <td>Av.Javier Barr...</td>
-                        <td>Av.Javier Barr...</td>
-                        <td>Jenkintown</td>
-                        <td>PA</td>
-                        <td>19046</td>
-                        <td>US</td>
+                        <td>Av.Javier Barret</td>
+                        <td>Av.Javier Barre</td>
+                        <td>Av.Javier Barre</td>
+                        <td>Mexico City</td>
+                        <td>Cool Santa Felorida</td>
+                        <td>01210</td>
+                        <td>Mexico</td>
+                        <td>Deborah Goldman..</td>
+                        <td>Mexico</td>
+                        <td>Deborah Goldman..</td>
+                    </tr>
+                    <tr class="activity-table-bg">
+                        <td class="col-filter"></td>
+                        <td class="col-checkbox"><input type="checkbox"></td>
+                        <td>CB Theatre Expert</td>
                         <td></td>
+                        <td>Av.Javier Barret</td>
+                        <td>Av.Javier Barre</td>
+                        <td>Av.Javier Barre</td>
+                        <td>Mexico City</td>
+                        <td>Cool Santa Felorida</td>
+                        <td>01210</td>
+                        <td>Mexico</td>
+                        <td>Deborah Goldman..</td>
+                        <td>Mexico</td>
+                        <td>Deborah Goldman..</td>
+                    </tr>
+                    <tr>
+                        <td class="col-filter"></td>
+                        <td class="col-checkbox"><input type="checkbox"></td>
+                        <td>CB Theatre Expert</td>
+                        <td></td>
+                        <td>Av.Javier Barret</td>
+                        <td>Av.Javier Barre</td>
+                        <td>Av.Javier Barre</td>
+                        <td>Mexico City</td>
+                        <td>Cool Santa Felorida</td>
+                        <td>01210</td>
+                        <td>Mexico</td>
+                        <td>Deborah Goldman..</td>
+                        <td>Mexico</td>
+                        <td>Deborah Goldman..</td>
+                    </tr>
+                    <tr class="activity-table-bg">
+                        <td class="col-filter"></td>
+                        <td class="col-checkbox"><input type="checkbox"></td>
+                        <td>CB Theatre Expert</td>
+                        <td></td>
+                        <td>Av.Javier Barret</td>
+                        <td>Av.Javier Barre</td>
+                        <td>Av.Javier Barre</td>
+                        <td>Mexico City</td>
+                        <td>Cool Santa Felorida</td>
+                        <td>01210</td>
+                        <td>Mexico</td>
+                        <td>Deborah Goldman..</td>
+                        <td>Mexico</td>
+                        <td>Deborah Goldman..</td>
+                    </tr>
+                    <tr>
+                        <td class="col-filter"></td>
+                        <td class="col-checkbox"><input type="checkbox"></td>
+                        <td>CB Theatre Expert</td>
+                        <td></td>
+                        <td>Av.Javier Barret</td>
+                        <td>Av.Javier Barre</td>
+                        <td>Av.Javier Barre</td>
+                        <td>Mexico City</td>
+                        <td>Cool Santa Felorida</td>
+                        <td>01210</td>
+                        <td>Mexico</td>
+                        <td>Deborah Goldman..</td>
+                        <td>Mexico</td>
+                        <td>Deborah Goldman..</td>
+                    </tr>
+                    <tr class="activity-table-bg">
+                        <td class="col-filter"></td>
+                        <td class="col-checkbox"><input type="checkbox"></td>
+                        <td>CB Theatre Expert</td>
+                        <td></td>
+                        <td>Av.Javier Barret</td>
+                        <td>Av.Javier Barre</td>
+                        <td>Av.Javier Barre</td>
+                        <td>Mexico City</td>
+                        <td>Cool Santa Felorida</td>
+                        <td>01210</td>
+                        <td>Mexico</td>
+                        <td>Deborah Goldman..</td>
+                        <td>Mexico</td>
+                        <td>Deborah Goldman..</td>
+                    </tr>
+                    <tr>
+                        <td class="col-filter"></td>
+                        <td class="col-checkbox"><input type="checkbox"></td>
+                        <td>CB Theatre Expert</td>
+                        <td></td>
+                        <td>Av.Javier Barret</td>
+                        <td>Av.Javier Barre</td>
+                        <td>Av.Javier Barre</td>
+                        <td>Mexico City</td>
+                        <td>Cool Santa Felorida</td>
+                        <td>01210</td>
+                        <td>Mexico</td>
+                        <td>Deborah Goldman..</td>
+                        <td>Mexico</td>
+                        <td>Deborah Goldman..</td>
+                    </tr>
+                    <tr class="activity-table-bg">
+                        <td class="col-filter"></td>
+                        <td class="col-checkbox"><input type="checkbox"></td>
+                        <td>CB Theatre Expert</td>
+                        <td></td>
+                        <td>Av.Javier Barret</td>
+                        <td>Av.Javier Barre</td>
+                        <td>Av.Javier Barre</td>
+                        <td>Mexico City</td>
+                        <td>Cool Santa Felorida</td>
+                        <td>01210</td>
+                        <td>Mexico</td>
+                        <td>Deborah Goldman..</td>
+                        <td>Mexico</td>
+                        <td>Deborah Goldman..</td>
+                    </tr>
+                    <tr>
+                        <td class="col-filter"></td>
+                        <td class="col-checkbox"><input type="checkbox"></td>
+                        <td>CB Theatre Expert</td>
+                        <td></td>
+                        <td>Av.Javier Barret</td>
+                        <td>Av.Javier Barre</td>
+                        <td>Av.Javier Barre</td>
+                        <td>Mexico City</td>
+                        <td>Cool Santa Felorida</td>
+                        <td>01210</td>
+                        <td>Mexico</td>
+                        <td>Deborah Goldman..</td>
                     </tr>
                 </tbody>
             </table>
+        </div>
+
+        <!-- Grid View (Hidden initially) -->
+        <div class="activity-grid-wrapper" id="contacts-grid-view" style="display: none;">
+            <div class="grid-card-record">
+                <div class="grid-card-body">
+                    <div class="grid-card-row">
+                        <div class="grid-field">
+                            <span class="grid-label">Company Name</span>
+                            <span class="grid-value">CB Theatre Expert</span>
+                        </div>
+                        <div class="grid-field">
+                            <span class="grid-label">Company Name 2</span>
+                            <span class="grid-value"></span>
+                        </div>
+                        <div class="grid-field">
+                            <span class="grid-label">Full Address</span>
+                            <span class="grid-value">Av.Javier Barret</span>
+                        </div>
+                        <div class="grid-field">
+                            <span class="grid-label">Address 1</span>
+                            <span class="grid-value">Av.Javier Barre</span>
+                        </div>
+                        <div class="grid-field">
+                            <span class="grid-label">City</span>
+                            <span class="grid-value">Mexico City</span>
+                        </div>
+                        <div class="grid-field">
+                            <span class="grid-label">State</span>
+                            <span class="grid-value">Cool Santa Felorida</span>
+                        </div>
+                    </div>
+                    <div class="grid-card-row mt-3">
+                        <div class="grid-field">
+                            <span class="grid-label">ZIP Code</span>
+                            <span class="grid-value">01210</span>
+                        </div>
+                        <div class="grid-field">
+                            <span class="grid-label">Country</span>
+                            <span class="grid-value">Mexico</span>
+                        </div>
+                        <div class="grid-field">
+                            <span class="grid-label">Contact Name</span>
+                            <span class="grid-value">Deborah Goldman..</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
     </div>
 
@@ -424,16 +803,34 @@
         <!-- Card Header -->
         <div class="lease-card-header">
             <h2 class="lease-card-title">Lease Activity Log</h2>
-            <div class="lease-card-actions">
-                <button class="lease-icon-btn1" id="log-info-btn">
-                    <img src="./src/icons/info.svg" alt="More">
-                </button>
-                <button class="lease-icon-btn2" id="log-grid-btn">
-                    <img src="./src/icons/grid.svg" alt="Grid" class="grid-icon">
-                </button>
-                <button class="lease-icon-btn2" id="log-collapse-btn">
-                    <img src="./src/icons/arrowTop.svg" alt="Collapse">
-                </button>
+            <div class="lease-card-actions-wrap" style="display: flex; align-items: center;">
+                <div class="lease-card-actions" id="log-actions-expanded" style="display: none;">
+                    <button class="lease-icon-btn2 shadow-btn" data-name="Add"><img src="./src/icons/plusIcon.svg"
+                            alt="Add"></button>
+                    <button class="lease-icon-btn2 shadow-btn" data-name="AI"><img src="./src/icons/aiIcon.svg"
+                            alt="AI"></button>
+                    <button class="lease-icon-btn2 shadow-btn" data-name="Copy"><img src="./src/icons/copyIcon.svg"
+                            alt="Copy"></button>
+                    <button class="lease-icon-btn2 shadow-btn" data-name="Edit"><img src="./src/icons/editIcon.svg"
+                            alt="Edit"></button>
+                    <button class="lease-icon-btn2 shadow-btn" data-name="Delete"><img src="./src/icons/delete.svg"
+                            alt="Delete"></button>
+                    <button class="lease-icon-btn2 shadow-btn" data-name="Excel"><img src="./src/icons/xlsIcon.svg"
+                            alt="Excel"></button>
+                    <button class="lease-icon-btn-blue shadow-btn" id="log-close-expanded-btn" data-name="Close"><img
+                            src="./src/icons/cancelIcon.svg" alt="Close"></button>
+                </div>
+                <div class="lease-card-actions" id="log-actions-default">
+                    <button class="lease-icon-btn1" id="log-info-btn">
+                        <img src="./src/icons/info.svg" alt="More">
+                    </button>
+                    <button class="lease-icon-btn2" id="log-grid-btn">
+                        <img src="./src/icons/grid.svg" alt="Grid" class="grid-icon">
+                    </button>
+                    <button class="lease-icon-btn2" id="log-collapse-btn">
+                        <img src="./src/icons/arrowTop.svg" alt="Collapse">
+                    </button>
+                </div>
             </div>
         </div>
 
@@ -495,5 +892,470 @@
             </table>
         </div>
     </div>
+    <!-- Sections Popup Overlay -->
+    <div class="sections-overlay" id="sections-overlay">
+        <div class="sections-popup" id="sections-popup">
+            <div class="sections-popup-header">
+                <div class="sections-popup-search">
+                    <img src="./src/icons/search.svg" class="sections-search-icon" alt="Search">
+                    <input type="text" class="sections-search-input" id="sections-search-input"
+                        placeholder="Search Section">
+                </div>
+                <button class="sections-popup-close" id="sections-popup-close">&times;</button>
+            </div>
+            <div class="sections-popup-body" id="sections-popup-body">
+                <!-- Column 1: A, B, C, D, S -->
+                <div class="sections-column">
+                    <div class="sections-letter-group" data-letter="A">
+                        <div class="sections-letter">A</div>
+                        <div class="sections-item">Administrative Fees</div>
+                        <div class="sections-item">Assignment/ Subletting</div>
+                    </div>
+                    <div class="sections-letter-group" data-letter="B">
+                        <div class="sections-letter">B</div>
+                        <div class="sections-item">Billing Information</div>
+                        <div class="sections-item">Broker</div>
+                    </div>
+                    <div class="sections-letter-group" data-letter="C">
+                        <div class="sections-letter">C</div>
+                        <div class="sections-item">Casualty</div>
+                        <div class="sections-item">Consent Standard</div>
+                        <div class="sections-item">Contacts</div>
+                        <div class="sections-item">Contraction Option</div>
+                    </div>
+                    <div class="sections-letter-group" data-letter="D">
+                        <div class="sections-letter">D</div>
+                        <div class="sections-item">Default & Remedies</div>
+                        <div class="sections-item">Documents</div>
+                    </div>
+                    <div class="sections-letter-group" data-letter="S">
+                        <div class="sections-letter">S</div>
+                        <div class="sections-item">Sales Breakpoints</div>
+                        <div class="sections-item">Sales History</div>
+                        <div class="sections-item">Sales Reporting</div>
+                        <div class="sections-item">Security Deposits</div>
+                        <div class="sections-item">Signages</div>
+                        <div class="sections-item">SNDA</div>
+                        <div class="sections-item">Sublease</div>
+                        <div class="sections-item">Summary of Changes</div>
+                        <div class="sections-item">Surrender Conditions</div>
+                    </div>
+                </div>
+
+                <!-- Column 2: E, F, G, T, U -->
+                <div class="sections-column">
+                    <div class="sections-letter-group" data-letter="E">
+                        <div class="sections-letter">E</div>
+                        <div class="sections-item">Estoppel Provision</div>
+                        <div class="sections-item">Exclusive Use</div>
+                        <div class="sections-item">Expansion Option</div>
+                        <div class="sections-item">Expense Recoveries</div>
+                        <div class="sections-item">Expense Recoveries OPEX</div>
+                        <div class="sections-item">Expense Recoveries Tax</div>
+                    </div>
+                    <div class="sections-letter-group" data-letter="F">
+                        <div class="sections-letter">F</div>
+                        <div class="sections-item">Force Majeure</div>
+                        <div class="sections-item">Free Rent/ Abatements</div>
+                    </div>
+                    <div class="sections-letter-group" data-letter="G">
+                        <div class="sections-letter">G</div>
+                        <div class="sections-item">Go Dark</div>
+                        <div class="sections-item">Green Clause</div>
+                        <div class="sections-item">Guaranty</div>
+                    </div>
+                    <div class="sections-letter-group" data-letter="T">
+                        <div class="sections-letter">T</div>
+                        <div class="sections-item">Tenant Alteration Rights</div>
+                        <div class="sections-item">Tenant Audit Rights</div>
+                        <div class="sections-item">Tenant Insurance</div>
+                        <div class="sections-item">Termination Clause</div>
+                        <div class="sections-item">Termination Option</div>
+                        <div class="sections-item">TI Allowance</div>
+                    </div>
+                    <div class="sections-letter-group" data-letter="U">
+                        <div class="sections-letter">U</div>
+                        <div class="sections-item">Utilities</div>
+                    </div>
+                </div>
+
+                <!-- Column 3: H, K, L -->
+                <div class="sections-column">
+                    <div class="sections-letter-group" data-letter="H">
+                        <div class="sections-letter">H</div>
+                        <div class="sections-item">Holdover</div>
+                    </div>
+                    <div class="sections-letter-group" data-letter="K">
+                        <div class="sections-letter">K</div>
+                        <div class="sections-item">Kick Out Option</div>
+                    </div>
+                    <div class="sections-letter-group" data-letter="L">
+                        <div class="sections-letter">L</div>
+                        <div class="sections-item">Landlord Capital</div>
+                        <div class="sections-item">Landlord Restriction</div>
+                        <div class="sections-item">Late Fees</div>
+                        <div class="sections-item">Lease Activity</div>
+                        <div class="sections-item">Lease Activity Log</div>
+                        <div class="sections-item">Lease AI Embedding Details</div>
+                        <div class="sections-item">Lease Information</div>
+                        <div class="sections-item">Leasehold Mortgage</div>
+                        <div class="sections-item">Letter of Credit</div>
+                    </div>
+                </div>
+
+                <!-- Column 4: M, O, P -->
+                <div class="sections-column">
+                    <div class="sections-letter-group" data-letter="M">
+                        <div class="sections-letter">M</div>
+                        <div class="sections-item">Marketing</div>
+                        <div class="sections-item">Miscellaneous</div>
+                    </div>
+                    <div class="sections-letter-group" data-letter="O">
+                        <div class="sections-letter">O</div>
+                        <div class="sections-item">Opening Cotenancy</div>
+                        <div class="sections-item">Operating Cotenancy</div>
+                    </div>
+                    <div class="sections-letter-group" data-letter="P">
+                        <div class="sections-letter">P</div>
+                        <div class="sections-item">Parking</div>
+                        <div class="sections-item">Permitting Use</div>
+                        <div class="sections-item">Predelivery and...</div>
+                        <div class="sections-item">Prohibited Uses Imposed ...</div>
+                        <div class="sections-item">Property Tax Protection</div>
+                        <div class="sections-item">Purchase Option</div>
+                    </div>
+                </div>
+
+                <!-- Column 5: R -->
+                <div class="sections-column">
+                    <div class="sections-letter-group" data-letter="R">
+                        <div class="sections-letter">R</div>
+                        <div class="sections-item">Radius Restrictions</div>
+                        <div class="sections-item">Recovery of Attorney's Fees</div>
+                        <div class="sections-item">Recurring Billings Details</div>
+                        <div class="sections-item">Refurbishment</div>
+                        <div class="sections-item">REIT Compliance</div>
+                        <div class="sections-item">Relocation</div>
+                        <div class="sections-item">Renewal Option</div>
+                        <div class="sections-item">Rent Commencement Date</div>
+                        <div class="sections-item">Repair & Maintenance</div>
+                        <div class="sections-item">Reporting Information</div>
+                        <div class="sections-item">Retail Billing</div>
+                        <div class="sections-item">ROFO/ROFR</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Sections popup toggle
+        const sectionsBtn = document.getElementById('sections-btn');
+        const sectionsOverlay = document.getElementById('sections-overlay');
+        const sectionsPopupClose = document.getElementById('sections-popup-close');
+        const sectionsPopup = document.getElementById('sections-popup');
+        const sectionsSearchInput = document.getElementById('sections-search-input');
+
+        function openSectionsPopup() {
+            sectionsOverlay.classList.add('active');
+            sectionsSearchInput.value = '';
+            filterSections('');
+            setTimeout(() => sectionsSearchInput.focus(), 100);
+        }
+
+        function closeSectionsPopup() {
+            sectionsOverlay.classList.remove('active');
+        }
+
+        sectionsBtn.addEventListener('click', openSectionsPopup);
+        sectionsPopupClose.addEventListener('click', closeSectionsPopup);
+
+        // Close on backdrop click
+        sectionsOverlay.addEventListener('click', (e) => {
+            if (e.target === sectionsOverlay) {
+                closeSectionsPopup();
+            }
+        });
+
+        // Close on Escape key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && sectionsOverlay.classList.contains('active')) {
+                closeSectionsPopup();
+            }
+        });
+
+        // Search / filter sections
+        sectionsSearchInput.addEventListener('input', (e) => {
+            filterSections(e.target.value);
+        });
+
+        function filterSections(query) {
+            const lowerQuery = query.toLowerCase().trim();
+            const groups = document.querySelectorAll('.sections-letter-group');
+
+            groups.forEach(group => {
+                const items = group.querySelectorAll('.sections-item');
+                let hasVisibleItem = false;
+
+                items.forEach(item => {
+                    if (lowerQuery === '' || item.textContent.toLowerCase().includes(lowerQuery)) {
+                        item.style.display = '';
+                        hasVisibleItem = true;
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+
+                group.style.display = hasVisibleItem ? '' : 'none';
+            });
+        }
+
+        // Card Collapse Logic
+        const collapseAllBtn = document.getElementById('collapse-all-btn');
+        const leaseCards = document.querySelectorAll('.lease-card');
+        let isAllCollapsed = false;
+
+        function toggleCard(card, forceCollapse) {
+            const isCollapsed = forceCollapse !== undefined ? forceCollapse : !card.classList.contains('collapsed');
+
+            // Find all toggle buttons in this card to keep icons in sync
+            const collapseBtns = card.querySelectorAll('[id$="-collapse-btn"] img, [id$="-collapse-expanded-btn"] img');
+
+            if (isCollapsed) {
+                card.classList.add('collapsed');
+                collapseBtns.forEach(img => {
+                    img.src = './src/icons/accordiandownIcon.svg';
+                    img.alt = 'Expand';
+                });
+            } else {
+                card.classList.remove('collapsed');
+                collapseBtns.forEach(img => {
+                    img.src = './src/icons/arrowTop.svg';
+                    img.alt = 'Collapse';
+                });
+            }
+        }
+
+        function updateCollapseAllButton() {
+            const allCollapsed = Array.from(leaseCards).every(c => c.classList.contains('collapsed'));
+
+            if (allCollapsed) {
+                isAllCollapsed = true;
+                collapseAllBtn.innerHTML = 'Expand All <img src="./src/icons/expandall.svg" alt="Expand All">';
+            } else {
+                isAllCollapsed = false;
+                collapseAllBtn.innerHTML = 'Collapse All <img src="./src/icons/collapse.svg" alt="Collapse All">';
+            }
+        }
+
+        // Individual card toggle
+        leaseCards.forEach(card => {
+            const collapseBtns = card.querySelectorAll('[id$="-collapse-btn"], [id$="-collapse-expanded-btn"]');
+            collapseBtns.forEach(collapseBtn => {
+                collapseBtn.addEventListener('click', () => {
+                    toggleCard(card);
+                    updateCollapseAllButton();
+                });
+            });
+        });
+
+        // Collapse/Expand All toggle
+        collapseAllBtn.addEventListener('click', () => {
+            isAllCollapsed = !isAllCollapsed;
+            leaseCards.forEach(card => toggleCard(card, isAllCollapsed));
+            updateCollapseAllButton();
+        });
+
+        // Card actions toggle logic helper
+        function setupCardActionsToggle(prefix) {
+            const infoBtn = document.getElementById(`${prefix}-info-btn`);
+            const closeBtn = document.getElementById(`${prefix}-close-expanded-btn`);
+            // actionsDefault no longer needs to be fully hidden. We just hide infoBtn.
+            const actionsExpanded = document.getElementById(`${prefix}-actions-expanded`);
+
+            if (infoBtn && closeBtn && actionsExpanded) {
+                infoBtn.addEventListener('click', () => {
+                    infoBtn.style.display = 'none';
+                    actionsExpanded.style.display = 'flex';
+                });
+
+                closeBtn.addEventListener('click', () => {
+                    actionsExpanded.style.display = 'none';
+                    infoBtn.style.display = ''; // relies on css display:flex or default
+                });
+            }
+        }
+
+        ['lease', 'activity', 'billing', 'contacts', 'log'].forEach(setupCardActionsToggle);
+
+        // Activity Grid/Table view toggle logic
+        const activityGridBtn = document.getElementById('activity-grid-btn');
+        const activityGridExpandedBtn = document.getElementById('activity-grid-expanded-btn');
+        const activityTableView = document.getElementById('activity-table-view');
+        const activityGridView = document.getElementById('activity-grid-view');
+        const activityGridActions = document.getElementById('activity-grid-actions');
+
+        const activityExpCopy = document.getElementById('activity-expanded-copy');
+        const activityExpEdit = document.getElementById('activity-expanded-edit');
+        const activityExpDelete = document.getElementById('activity-expanded-delete');
+
+        let isActivityGridView = false;
+
+        function toggleActivityView() {
+            isActivityGridView = !isActivityGridView;
+
+            const btns = [activityGridBtn, activityGridExpandedBtn].filter(Boolean);
+
+            if (isActivityGridView) {
+                if (activityTableView) activityTableView.style.display = 'none';
+                if (activityGridView) activityGridView.style.display = 'block';
+                if (activityGridActions) activityGridActions.style.display = 'flex';
+
+                // Hide copy/edit/delete from expanded action menu when grid view is open
+                if (activityExpCopy) activityExpCopy.style.display = 'none';
+                if (activityExpEdit) activityExpEdit.style.display = 'none';
+                if (activityExpDelete) activityExpDelete.style.display = 'none';
+
+                // Change grid buttons to gridViewIcon.svg
+                btns.forEach(btn => {
+                    const img = btn.querySelector('img');
+                    if (img) img.src = './src/icons/gridViewIcon.svg';
+                });
+            } else {
+                if (activityTableView) activityTableView.style.display = 'block';
+                if (activityGridView) activityGridView.style.display = 'none';
+                if (activityGridActions) activityGridActions.style.display = 'none';
+
+                // Repopulate copy/edit/delete into expanded action menu when table view is active
+                if (activityExpCopy) activityExpCopy.style.display = '';
+                if (activityExpEdit) activityExpEdit.style.display = '';
+                if (activityExpDelete) activityExpDelete.style.display = '';
+
+                // Change grid buttons back to grid.svg
+                btns.forEach(btn => {
+                    const img = btn.querySelector('img');
+                    if (img) img.src = './src/icons/grid.svg';
+                });
+            }
+        }
+
+        if (activityGridBtn) activityGridBtn.addEventListener('click', toggleActivityView);
+        if (activityGridExpandedBtn) activityGridExpandedBtn.addEventListener('click', toggleActivityView);
+
+        // Contacts Grid/Table view toggle logic
+        const contactsGridBtn = document.getElementById('contacts-grid-btn');
+        const contactsTableView = document.getElementById('contacts-table-view');
+        const contactsGridView = document.getElementById('contacts-grid-view');
+        const contactsGridActions = document.getElementById('contacts-grid-actions');
+
+        const contactsExpCopy = document.getElementById('contacts-expanded-copy');
+        const contactsExpEdit = document.getElementById('contacts-expanded-edit');
+        const contactsExpDelete = document.getElementById('contacts-expanded-delete');
+
+        let isContactsGridView = false;
+
+        function toggleContactsView() {
+            isContactsGridView = !isContactsGridView;
+
+            if (isContactsGridView) {
+                if (contactsTableView) contactsTableView.style.display = 'none';
+                if (contactsGridView) contactsGridView.style.display = 'block';
+                if (contactsGridActions) contactsGridActions.style.display = 'flex';
+
+                if (contactsExpCopy) contactsExpCopy.style.display = 'none';
+                if (contactsExpEdit) contactsExpEdit.style.display = 'none';
+                if (contactsExpDelete) contactsExpDelete.style.display = 'none';
+
+                if (contactsGridBtn) {
+                    const img = contactsGridBtn.querySelector('img');
+                    if (img) img.src = './src/icons/gridViewIcon.svg';
+                }
+            } else {
+                if (contactsTableView) contactsTableView.style.display = 'block';
+                if (contactsGridView) contactsGridView.style.display = 'none';
+                if (contactsGridActions) contactsGridActions.style.display = 'none';
+
+                if (contactsExpCopy) contactsExpCopy.style.display = '';
+                if (contactsExpEdit) contactsExpEdit.style.display = '';
+                if (contactsExpDelete) contactsExpDelete.style.display = '';
+
+                if (contactsGridBtn) {
+                    const img = contactsGridBtn.querySelector('img');
+                    if (img) img.src = './src/icons/grid.svg';
+                }
+            }
+        }
+
+        if (contactsGridBtn) contactsGridBtn.addEventListener('click', toggleContactsView);
+
+        // Main Menu Dropdown Toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mainMenuDropdown = document.getElementById('main-menu-dropdown');
+
+        if (menuBtn && mainMenuDropdown) {
+            menuBtn.addEventListener('click', function(e) {
+                e.stopPropagation();
+                mainMenuDropdown.classList.toggle('open');
+            });
+
+            // Close dropdown when clicking outside
+            document.addEventListener('click', function(e) {
+                const wrapper = document.getElementById('main-menu-wrapper');
+                if (wrapper && !wrapper.contains(e.target)) {
+                    mainMenuDropdown.classList.remove('open');
+                }
+            });
+
+            // Close on Escape key
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape') {
+                    mainMenuDropdown.classList.remove('open');
+                }
+            });
+        }
+        // Profile Dropdown Toggle
+        const profileBtn = document.getElementById('profile-btn');
+        const profileDropdown = document.getElementById('profile-dropdown');
+        const profileWrapper = document.getElementById('profile-wrapper');
+
+        if (profileBtn && profileDropdown && profileWrapper) {
+            profileBtn.addEventListener('click', function(e) {
+                e.stopPropagation();
+                const isOpen = profileDropdown.classList.toggle('open');
+                profileWrapper.classList.toggle('open', isOpen);
+
+                // Close main menu if open
+                if (isOpen && mainMenuDropdown) {
+                    mainMenuDropdown.classList.remove('open');
+                }
+            });
+
+            // Close dropdown when clicking outside
+            document.addEventListener('click', function(e) {
+                if (!profileWrapper.contains(e.target)) {
+                    profileDropdown.classList.remove('open');
+                    profileWrapper.classList.remove('open');
+                }
+            });
+
+            // Close on Escape key
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape') {
+                    profileDropdown.classList.remove('open');
+                    profileWrapper.classList.remove('open');
+                }
+            });
+        }
+
+        // Also close profile dropdown when main menu opens
+        if (menuBtn && profileDropdown && profileWrapper) {
+            menuBtn.addEventListener('click', function() {
+                profileDropdown.classList.remove('open');
+                profileWrapper.classList.remove('open');
+            });
+        }
+
+    </script>
 </body>
+
 </html>

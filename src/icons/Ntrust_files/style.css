@@ -1,0 +1,3811 @@
+:root {
+  --primary-color-blue: #004c6b;
+  --secondary-color-pink: #ff8c6d;
+  --black: #000000;
+  --white: #ffffff;
+  --error: rgba(152, 38, 32, 1);
+  --full-height: 100vh;
+  --primary-color: #08316d;
+}
+
+.roboto-regular {
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.roboto-medium {
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.roboto-bold {
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+body {
+  background: #f3f6fe;
+  max-width: 1920px;
+  margin: auto;
+}
+/* Header Section */
+
+.main_header_layout {
+ height: 80px;
+  background-color: white;
+  box-shadow: 0px 8px 28px 0px #4859661a;
+}
+
+.brand_logo {
+  width: 157.05px;
+  height: 38px;
+  margin: 21px 0px 21px 32px;
+}
+
+.title_overlay {
+  justify-content: end;
+  display: flex;
+  width: 100%;
+}
+
+.demo_title {
+  color: var(--90, #0d47a1);
+  font-family: Roboto;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 28.13px;
+  text-align: left;
+  margin: 26px 0px;
+}
+
+.header_items {
+  width: 794px;
+  height: 80px;
+  margin-left: 54px;
+  display: flex;
+}
+
+.item_list {
+  width: 587px;
+  height: 46px;
+  margin: 17px 0px;
+  display: flex;
+}
+
+.item_list a {
+  font-size: 15px;
+  margin-bottom: 0px;
+  margin-top: 2px;
+  text-decoration: none;
+  color: var(--Black, #000000);
+}
+
+.item_list p {
+  font-size: 15px;
+  margin-bottom: 0px;
+  margin-top: 2px;
+}
+
+.home_btn {
+  width: 97px;
+  height: 40px;
+  padding: 8px;
+  display: flex;
+  gap: 8px;
+}
+
+.home_img{
+  width: 26px;
+  height: 24px;
+}
+
+.split_bar {
+  border-left: 2px solid #e4e4e4;
+  height: 46px;
+}
+
+.myTask_btn {
+  width: 113px;
+  height: 46px;
+  padding: 8px;
+  display: flex;
+  gap: 8px;
+}
+
+.task_img {
+  width: 24px;
+  height: 24px;
+}
+.builder_img{
+  width: 24px;
+  height: 24px;
+}
+.queue_img{
+  width: 24px;
+  height: 24px;
+}
+
+.reportBuilder_btn {
+  width: 153px;
+  height: 44px;
+  padding: 8px;
+  display: flex;
+  gap: 8px;
+}
+
+.reportsQueue_btn {
+  width: 173px;
+  height: 42px;
+  padding: 8px;
+  display: flex;
+  gap: 8px;
+}
+
+.profile_section {
+  width: 210px;
+  height: 80px;
+  display: flex;
+}
+
+.profile_img {
+  width: 50px;
+  height: 50px;
+}
+
+.downarrow_img {
+  width: 8px;
+  height: 4px;
+  margin: 23px 0px;
+}
+
+.profile_items {
+  width: 180px;
+  height: 50px;
+  top: 15px;
+  left: 31px;
+  display: flex;
+  margin: 15px 1px 15px 15px;
+  cursor: pointer;
+}
+
+.profile_items p {
+  margin: 16px 14px !important;
+  width: 100px;
+  height: 19px;
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 18.75px;
+  text-align: left;
+}
+
+/* Details Section */
+
+.details_section {
+  padding: 10px;
+  gap: 10px;
+}
+.demo_property_color {
+  color: #8b96aa;
+}
+
+.detail_items {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: start;
+  padding-left: 20px;
+}
+
+.details_left_arrow,
+.details_right_arrow {
+  width: 40px;
+  height: 40px;
+}
+
+.name_details {
+  margin: 10px 22px;
+}
+
+.name_details p {
+  margin-bottom: 0px;
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 20px;
+  letter-spacing: 0.0015em;
+  text-align: left;
+  width: 532px;
+  height: 20px;
+  color: var(--Black, #000000);
+}
+
+.search_input {
+  height: 42px;
+  width: 455px;
+  outline: none;
+  background-color: transparent;
+  border: none;
+  padding-left: 10px;
+}
+.search_icon {
+  height: 20px;
+  margin-right: 15px;
+  width: 20px;
+}
+.search_bar {
+  border-radius: 8px;
+  max-width: 455px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  background-color: #ffffff;
+  justify-content: space-between;
+  border: 1px solid #7e7e7e;
+  color: #7E7E7E
+}
+
+.search_section{
+  width:100%;
+
+  display: flex !important;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.status_section {
+  height: 20px;
+  gap: 5px;
+  margin: 10px 0px;
+}
+.workflow_bar {
+  width: 100%;
+  display: flex !important;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+}
+.status_section p {
+  margin-bottom: 0px;
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 20px;
+  letter-spacing: 0.0015em;
+  text-align: left;
+  width: 127px;
+  color: #000000;
+}
+
+.status_section span {
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 20px;
+  letter-spacing: 0.0015em;
+  text-align: left;
+  color: #2d9e0e;
+}
+
+.active_icon_img {
+  width: 5px;
+  height: 10px;
+  margin: 5px 0px 5px 5px;
+}
+.Add_plusIcon {
+  height: 40px;
+  cursor: pointer;
+  display: flex;
+  width: 133px;
+  text-wrap: nowrap;
+  flex-direction: row;
+  background-color: #0d47a1;
+  align-items: center;
+  justify-content: space-evenly;
+  border-radius: 4px;
+  border: 1px solid #0d47a1;
+  color: #ffffff;
+}
+
+.add_record_btn {
+ outline: none;
+ border: none;
+ font-family: Roboto;
+ font-size: 16px;
+ font-weight: 600;
+ line-height: 18.75px;
+ text-align: left; 
+}
+
+
+.active_bar {
+  border-bottom: 1px solid #2d9e0e;
+}
+
+/* sections and collapse */
+
+.collapse_section {
+  padding: 18px 0px 18px 34px;
+  color: var(--white);
+  background-color: white;
+}
+
+.common_section {
+  gap: 11px;
+}
+
+.sections_button {
+  width: 136px;
+  height: 40px;
+  padding: 4px 4px 2px 13px;
+  gap: 29px;
+  border-radius: 4px;
+  border: 1px solid #0d47a1;
+  background: #0d47a1;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.sections_button p {
+  margin-bottom: 0px;
+  width: 63px;
+  height: 19px;
+  padding: 10px 0px 10px 13px;
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 10.75px;
+  text-align: left;
+}
+
+.collapse_all_button {
+  width: 139px;
+  height: 40px;
+  padding: 10px 12px 10px 12px;
+  gap: 8px;
+  border-radius: 4px;
+  background: #ffffff;
+  border: 1px solid var(--90, #0d47a1);
+  color: var(--90, #0d47a1);
+  cursor: pointer;
+}
+
+.collapse_all_button p {
+  margin-bottom: 0px;
+  width: 87px;
+  height: 19px;
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 18.75px;
+  letter-spacing: 0.0125em;
+  text-align: left;
+}
+
+.expand_all_button {
+  width: 139px;
+  height: 40px;
+  padding: 10px 12px 10px 12px;
+  gap: 8px;
+  border-radius: 4px;
+  background: #ffffff;
+  border: 1px solid var(--90, #0d47a1);
+  color: var(--90, #0d47a1);
+  cursor: pointer;
+}
+
+.expand_all_button p {
+  margin-bottom: 0px;
+  width: 87px;
+  height: 19px;
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 18.75px;
+  letter-spacing: 0.0125em;
+  text-align: left;
+}
+
+.search_icon2 {
+  width: 18px;
+  height: 18px;
+  margin-top: 7px;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.rotate {
+  transform: rotate(180deg);
+  transition: transform 0.3s ease;
+}
+
+.rotate-back {
+  transform: rotate(0deg);
+  transition: transform 0.3s ease;
+}
+
+.toggle_menu {
+  cursor: pointer;
+}
+
+.dropdown_menu {
+  width: 227px;
+  height: 244px;
+  border-radius: 10px;
+  background: #ffffff;
+  position: absolute;
+  box-shadow: 0px 0px 30px 0px #0000001a;
+  top: 145px;
+  right: 40px;
+  z-index: 2;
+}
+
+.dropdown_item {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: background-color 0.3s;
+  width: 227px;
+  height: 61px;
+  padding: 8px 16px 8px 16px;
+  border-bottom: 1px solid #e3e3e3;
+}
+.dropdown-options .dropdown-item-single {
+  font-family: Inter;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 27.2px;
+  text-align: left;  
+  padding: 5px;
+  color: Black;
+  border-bottom: 1px dashed #e3e3e3;
+}
+
+.dropdown_item:hover {
+  background-color: #f3f6fe;
+}
+
+.dropdown_item img {
+  width: 20px;
+  height: 20px;
+}
+
+.dropdown_item span {
+  margin: 0 10px;
+  font-family: Inter;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 27.2px;
+  text-align: left;
+  color: var(--Black, #000000);
+}
+
+.img_end {
+  position: absolute;
+  right: 8px;
+}
+.accordian_right_icons img {
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+  border-radius: 4px; 
+}
+/* section model */
+
+/* Customizing the modal width, height, and positioning */
+#sectionsModal .modal-dialog {
+
+  margin: 0 auto; /* Center the modal */
+}
+
+#sectionsModal .modal-content {
+ 
+  height: 596px;
+  background-color: #ffffff;
+  padding: 20px 0 0 0;
+  border-radius: 8px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  box-shadow: 0px 4px 7px rgba(0, 0, 0, 0.25);
+  overflow-y: scroll;
+  scrollbar-width: none;
+}
+
+#sectionsModal .modal-header {
+  padding: 0;
+  border-bottom: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#sectionsModal .modal-content::-webkit-scrollbar {
+  width: 12px; /* Adjust scrollbar width */
+}
+
+#sectionsModal .modal-content::-webkit-scrollbar-track {
+  background: #f3f2f2; /* Track color */
+  border-radius: 10px;
+}
+
+#sectionsModal .modal-content::-webkit-scrollbar-thumb {
+  background-color: #aeaeae; /* Thumb color */
+  border-radius: 10px;
+  border: 3px solid #f3f2f2; /* Adds padding around the thumb */
+}
+
+#sectionsModal .modal-content::-webkit-scrollbar-thumb:hover {
+  background-color: #aeaeae; /* Thumb hover color */
+}
+
+#sectionsModal .search_bar_model {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding-left: 20px;
+  width: 524px;
+  height: 40px;
+  padding: 8px 16px 8px 16px;
+  gap: 12px;
+  border-radius: 4px;
+  background: #ffffff;
+  border: 1px solid var(--90, #0d47a1);
+}
+
+#sectionsModal .search_input {
+  flex: 1;
+  width: 100%;
+  height: 14px;
+  font-family: Roboto;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 14px;
+  text-align: left;
+  color: #9ca3af;
+}
+
+#sectionsModal {
+  top: 60px;
+  opacity: 1;
+  padding-right: 0px !important;
+}
+
+.alphabetical-list h6 {
+  width: 220px;
+  height: 42px;
+  padding: 8px 0px 0px 0px;
+  gap: 10px;
+  border-bottom: 1px solid #0000001a;
+  font-family: Roboto;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 26px;
+  text-align: left;
+  color: var(--90, #0d47a1);
+}
+
+.alphabetical-list ul li {
+  width: 220px;
+  height: 26px;
+  gap: 2px;
+  font-family: Roboto;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: left;
+  color: #484848;
+}
+
+.proprety_one,
+.proprety_two,
+.proprety_three,
+.proprety_four .proprety_five,
+.proprety_six,
+.proprety_seven {
+  width: 180px;
+  height: 482px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.accordian_main_body {
+  max-width: 100% !important;
+  width: 100%;
+  padding: 5px;
+  background-color: rgb(255, 255, 255);
+  border-bottom: none !important;
+  border-radius: 8px;
+}
+
+.accordian_label {
+  font-size: 24px;
+  font-weight: 500;
+  color: #001b3b;
+  font-family: "Roboto", sans-serif;
+}
+
+.collapsible {
+ 
+  border: none !important;
+   padding: 0;
+  list-style: none !important;
+}
+.underline{
+  margin-bottom: 10px;
+  border: 1px solid #E9E9E9;
+}
+
+/* Basic grid layout for the container */
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  /* 5 equal-width columns */
+  gap: 20px;
+ 
+  margin-top: 10px;
+ 
+  
+}
+.grid-container1 {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  /* 5 equal-width columns */
+  gap: 20px;
+ 
+  margin-top: 10px;
+ 
+  
+}
+
+/* Style for each grid item */
+.grid-item {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Full-width item for "Notes" */
+.grid-item.full-width {
+  grid-column: span 5;
+}
+.grid-item.full-width1 {
+  grid-column: span 5;
+}
+
+/* Label and value styling */
+.label {
+  color: #000000;
+  font-family: Roboto;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 20px;
+  text-align: left;
+}
+
+.value {
+  color: #636363;
+  font-family: Roboto;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+}
+
+.action-menu {
+  cursor: pointer;
+}
+
+.collapsible-body {
+  display: none;
+  border-bottom: none;
+  padding: 0px 25px 22px 30px;
+}
+.collapsible-header {
+  padding: 10px 27px 0px 27px;
+  height: 68px;
+  /* border-bottom: 1px solid #e9e9e9 !important; */
+}
+
+.collapsible-body.open {
+  display: block;
+}
+
+.accordian_right_icons img.active {
+  display: inline-block;
+}
+
+a {
+  text-decoration: underline;
+}
+
+.accordian_lease,
+.accordian_billing,
+.accordian_lease_activity,
+.accordian_contatcs {
+  padding: 10px 35px;
+}
+
+.checkboxStyle{
+  height: 22px !important;
+  width: 22px !important;
+}
+.hidden-icon {
+  display: none;
+}
+
+.icon-group img {
+  cursor: pointer;
+
+}
+.table_boxshawdow{
+  margin: 10px 20px; /* Add some space around the nested table */
+  padding: 10px;
+  border-radius: 8px; /* Rounded corners */
+  background-color: #f9f9f9; /* Light background color for differentiation */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow effect */
+  border: 1px solid #ddd; /* Optional border */
+}
+
+/* Basic styling for table and container */
+.table-container {
+    width: 100%;
+    overflow-x: auto; /* Enable horizontal scroll */
+}
+.table-header-wrapper,.table-header-wrapper1  {
+    overflow-x: auto;
+}
+
+.table-wrapper, .table-body-wrapper ,.table-body-wrapper1 {
+    width: 100%;
+    overflow-x: auto;
+}
+/* Ensure horizontal scrolling for both thead and tbody */
+.table-wrapper,
+.table-body-wrapper ,
+.table-body-wrapper1 {
+    max-width: 100%;
+    display: block; 
+}
+
+.my-custom-table {
+    border-bottom: 0px !important;
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed; /* Ensures equal column widths */
+}
+
+/* Header styling */
+.my-custom-table th, .my-custom-table td {
+    padding: 10px;
+    text-align: left;
+    border: 1px solid #ddd;
+    white-space: nowrap; /* Prevent text wrapping */
+    overflow: hidden; /* Prevent text overflow */
+    text-overflow: ellipsis; /* Truncate overflowing text with ellipsis */
+}
+
+.my-custom-table th {
+    background-color: #f5f5f5;
+    position: sticky;
+    top: 0;
+    z-index: 2;
+}
+
+/* Fixed column width for better layout control */
+.fixed_width1 {
+    width: 50px; /* Adjust according to the content */
+}
+
+.table_header {
+    width: 180px; /* Adjust as necessary */
+}
+
+/* Make sure filter inputs inside the table are well-styled */
+.First_Input {
+    width: 100%;
+    padding: 5px;
+    box-sizing: border-box;
+    border: 1px solid #ddd;
+    background-color: #f9f9f9;
+}
+
+/* Make column widths fixed */
+.my-custom-table th:nth-child(1), 
+.my-custom-table td:nth-child(1),
+.my-custom-table th:nth-child(2),
+.my-custom-table td:nth-child(2) {
+    width: 50px; /* Adjust the first two columns */
+}
+
+.my-custom-table th,
+.my-custom-table td {
+    width: 200px; /* Adjust the "Company Name" column width */
+}
+.table-header-wrapper::-webkit-scrollbar, .table-header-wrapper1::-webkit-scrollbar, 
+.table-body-wrapper::-webkit-scrollbar ,.table-body-wrapper1::-webkit-scrollbar {
+    width: 8px;
+    height: 8px; /* Adjust height for better visibility */
+}
+.table-header-wrapper::-webkit-scrollbar-thumb, .table-header-wrapper1::-webkit-scrollbar-thumb, 
+.table-body-wrapper::-webkit-scrollbar-thumb ,.table-body-wrapper1::-webkit-scrollbar-thumb{
+    background-color: #888; /* Customize thumb color */
+    border-radius: 4px;
+}
+.table-header-wrapper::-webkit-scrollbar-thumb:hover, .table-header-wrapper1::-webkit-scrollbar-thumb:hover, 
+.table-body-wrapper::-webkit-scrollbar-thumb:hover ,.table-body-wrapper1::-webkit-scrollbar-thumb:hover{
+    background-color: #555; /* Change color on hover */
+}
+
+/* Handle large text in contact names */
+/* Add a scrollbar if the content exceeds the width */
+.table-body-wrapper,.table-body-wrapper1 {
+    max-height: 650px; /* Optional: restrict the height for scrolling */
+}
+/* Hide horizontal and vertical scrollbars but keep scrolling functionality */
+ .table-header-wrapper ,.table-header-wrapper{
+    -ms-overflow-style: none;  /* Internet Explorer 10+ */
+    scrollbar-width: none;      /* Firefox */
+}
+
+ .table-header-wrapper::-webkit-scrollbar,.table-header-wrapper1::-webkit-scrollbar {
+    display: none;  /* Hide scrollbars in Chrome, Safari, and Edge */
+}
+
+.nt-table {
+  border-bottom: 0px !important;
+  font-size: 16px;
+  width: 100%;
+  border-collapse: collapse;
+  i {
+    color: #0d47a1;
+  }
+  th {
+    margin-top: 10px;
+    background-color: #d5e5ff;
+    padding: 10px 6px;
+    position: sticky;
+    div {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+  }
+  td {
+    padding: 18px 6px;
+    border: none !important;
+  }
+  th:first-child {
+    border-radius: 11px 0px 0px 11px;
+    text-align: center;
+  }
+  th:last-child {
+    border-radius: 0px 11px 11px 0px;
+  }
+  td:first-child {
+    border-radius: 4px 0px 0px 4px;
+  }
+  td:last-child {
+    border-radius: 0px 4px 4px 0px;
+  }
+  tbody > tr > td {
+    color: #636363;
+  }
+  tbody > tr:nth-of-type(even) > td,
+  tbody > tr:nth-of-type(even) > th {
+    color: #636363 !important;
+  }
+  .sort_icon {
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 3px;
+    img {
+      width: 6px;
+    }
+  }
+  .th-filter-icon {
+    text-align: right;
+    cursor: pointer;
+  }
+  .edit-icons {
+    display: flex;
+    gap: 10px;
+    img {
+      cursor: pointer;
+    }
+  }
+}
+
+.nt-table thead th {
+  position: sticky; 
+  top: 0;
+  background-color: #d5e5ff; 
+  z-index: 2; 
+}
+
+.grid-view{
+  display: none;
+}
+.grid-view1 {
+  display: none;
+  padding-bottom: 20px;
+}
+
+.lease_icons{
+  border-bottom: 1px solid #E9E9E9;
+  cursor: pointer;
+}
+
+.lease_icons1{
+  cursor: pointer;
+}
+
+.table-view1 {
+  display: block;
+  /* or 'none' based on your default view */
+}
+
+.First_Input {
+  width: 170px !important;
+  border: 0.5px solid #7e7e7e;
+  outline: none;
+  border-radius: 8px;
+  height: 35px;
+}
+
+.First_Input::placeholder {
+  font-size: 14px;
+  font-weight: 400;
+  padding-left: 20px;
+}
+.show-filters-contacts .show-filters,
+.show-filters0,
+.show-filters1 {
+  display: none;
+}
+
+.CopyImage1,
+.CopyImage {
+  display: none;
+}
+
+.nestedIcons {
+  display: flex;
+  justify-content: end;
+
+  gap: 10px;
+  /* height: 40px; */
+}
+
+/* Style the nested table */
+.nested-table {
+  width: 100%;
+  background-color: white;
+  border-collapse: collapse;
+}
+
+.nested-table th,
+.nested-table td {
+  padding: 8px;
+  color: #000000;
+  background-color: white;
+}
+
+.nested-table th {
+  font-weight: bold;
+}
+
+input[type="checkbox"] {
+  width: 22px !important;
+  height: 22px;
+ }
+
+/* grid view */
+.lease_log_one {
+  width: 100%;
+  height: 547px;
+  gap: 10px;
+  border-radius: 10px;
+  opacity: 0px;
+}
+
+.lease_activity_section_one {
+  width: 100%;
+  height: 186px;
+  padding: 16px 10px 16px 10px;
+  gap: 10px;
+  border-radius: 10px;
+  opacity: 0px;
+}
+
+.lease_sec1_heading {
+  width: 100%;
+  height: 24px;
+  padding: 0px 20px 10px 20px;
+}
+
+.lease_heading {
+  width: 209px;
+  height: 20px;
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 18.75px;
+  text-align: left;
+  color: var(--90, #0d47a1);
+}
+
+.lease_activity_info {
+  width: 100%;
+  height: 136px;
+  border-top: 1px solid #e9e9e9;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  column-gap: 20px;
+  row-gap: 15px;
+  padding: 20px;
+}
+
+.lease_activity_info p {
+  padding-top: 20px;
+  margin-bottom: 0px;
+  display: flex;
+  flex-direction: column;
+  height: 44px;
+  width: 100%;
+  font-family: Roboto;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 20px;
+  text-align: left;
+  color: #000000;
+}
+
+.lease_activity_info span {
+  font-size: 15px;
+  color: #636363;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+}
+
+.original_date {
+  width: 158px !important;
+}
+
+.lease_activity_section_two {
+  width: 100%;
+  height: 320px;
+  gap: 10px;
+  padding: 0px 0px 16px 0px;
+  margin-left: 16px;
+  border-left: 1px solid #E9E9E9;
+  border-right: 1px solid #E9E9E9;
+}
+
+.estimation_planning {
+  height: 319px;
+  gap: 10px;
+  margin: 14px 20px 14px 20px;
+  border: 0px 0px 0px 1px;
+}
+
+.estimate_heading {
+  width: 100%;
+  height: 54px;
+  padding: 14px 20px 14px 20px;
+  gap: 10px;
+  background: #f5f7fa;
+  border-top: 1px solid #E9E9E9;
+}
+
+.planning_icons {
+  margin-right: 35px;
+  cursor: pointer;
+}
+
+.planning_details {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 20px;
+  padding: 20px;
+  border-bottom: 1px solid #E9E9E9;
+}
+.leaseActivity_details {
+  border-bottom: none !important;
+}
+
+.planning_details p {
+  font-family: Roboto;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 20px;
+  text-align: left;
+  color: #000000;
+  display: flex;
+  flex-direction: column;
+  height: 10px;
+  width: 100%;
+}
+
+.planning_details span {
+  font-size: 15px;
+  color: #636363;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+}
+
+.prop ul {
+  list-style-position: inside;
+  margin-bottom: 0px;
+  padding-left: 0px;
+}
+
+.prop ul li {
+  padding-left: 5px;
+}
+
+.prop ul li:hover {
+  width: 220px;
+  height: 26px;
+  border: 1px solid var(--90, #0d47a1);
+  border-radius: 4px;
+  cursor: pointer;
+  font-family: Roboto;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 26px;
+  text-align: left;
+  color: #484848;
+  background: #e3f2fd;
+}
+
+.model_close {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  cursor: pointer;
+}
+.model_close_for_addlease {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  cursor: pointer;
+}
+.model_close_for_addlease1{
+  position: sticky;
+  top: 10px;
+  right: 20px;
+  cursor: pointer;
+}
+.add_leaseModal_header{
+  font-size: 22px;
+  font-weight: 500;
+}
+.multiselect {
+  position: relative;
+  width: 100%;
+  font-family: Arial, sans-serif;
+}
+
+.selectBox {
+  cursor: pointer;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #fff;
+  height: 48px;
+}
+
+.selectBoxContent {
+  display: flex;
+  align-items: center;
+  gap: 8px; /* Spacing between icon and text */
+  width: 100%;
+}
+
+.left-icon {
+  font-size: 16px;
+  color: #6c757d; /* Icon color */
+}
+
+.selected-options {
+  outline: none;
+  border: none;
+  flex-grow: 1;
+  color: #7e7e7e;
+  font-family: Roboto;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 17.58px;
+  text-align: left;  
+}
+
+.dropdown-options {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+}
+
+.dropdown-options label {
+  display: block;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+.dropdown-options input[type="checkbox"] {
+  margin-right: 8px;
+}
+
+/* Show dropdown on open */
+.multiselect.open .dropdown-options {
+  display: block;
+}
+/* Style for the placeholder */
+.form_inputBox {
+  height: 48px;
+  outline: none;
+  border: 1px solid #d9d9d9;
+  border-radius: 4px;
+  color: #7e7e7e;
+  padding-left: 10px;
+  font-family: Roboto;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 16.41px;
+  text-align: left; 
+}
+.form_inputBox::placeholder {
+  padding-left: 10px;
+}
+/* dropdown table css */
+/* Container */
+/* Dropdown header */
+.dropdown {
+  position: relative;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 10px;
+  cursor: pointer;
+  background-color: white;
+}
+
+.dropdown-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dropdown-placeholder {
+  color: #888;
+}
+
+/* Dropdown content (hidden by default) */
+.dropdown-content {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: white;
+  max-height: 200px;
+  overflow-y: auto;
+  display: none; /* Hidden initially */
+  z-index: 1000;
+}
+
+/* Dropdown table */
+.dropdown-table {
+  width: 100%;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  border-collapse: collapse;
+  scrollbar-width: none;
+}
+.drop_table_nostyle {
+  border: none;
+  box-shadow: none;
+  overflow-y: scroll;
+}
+
+.dropdown-table th,
+.dropdown-table td {
+  padding: 8px 12px;
+  background-color: white;
+  border-bottom: 1px dashed #ccc;
+}
+
+.table tbody td {
+  border-top: none !important;
+}
+
+.dropdown-table thead tr th {
+  background-color: #e3e3e3 !important;
+  font-weight: bold;
+}
+
+.dropdown-options .Check_label_alignment {
+  display: flex !important;
+  flex-direction: row;
+  align-items: flex-start;
+  padding: 5px;
+  justify-content: flex-start;
+  border-bottom: 1px dotted #e3e3e3;
+  font-size: 14px;
+  font-weight: 500;
+  font-family: Inter;
+  line-height: 27.2px;
+  text-align: left;  
+}
+.dropdown-table tbody tr {
+  cursor: pointer;
+}
+
+.dropdown-table tbody tr:hover {
+  background-color: #f1f1f1;
+}
+
+/* Default Styles for Modal Content */
+#AddleaseModal .modal-content {
+  width: 1799px;
+  left: -480px;
+  max-width: 1800px;
+  max-height: 860px;
+  min-width: 1000px;
+  min-height: 860px;
+  resize: both;
+  overflow: auto;
+  position: relative;
+}
+
+#AddleaseModal .whole_model,
+#editleaseModal .whole_model {
+  display: flex;
+  flex-wrap: wrap;
+  height: 100%; /* Stretch to fit the resized modal */
+}
+
+#AddleaseModal .leftSideModalContent,
+#AddleaseModal .rightSideModalContent,
+#editleaseModal .leftSideModalContent,
+#editleaseModal .rightSideModalContent {
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 50%; /* Adjustable with flex */
+}
+
+#editleaseModal  .modal-content{
+  width: 1799px;
+  left: -480px;
+  max-width: 1800px;
+  max-height: 860px;
+  min-width: 1000px;
+  min-height: 860px;
+  resize: both;
+  overflow: auto;
+  position: relative;
+}
+#AddleaseActivityModal  .modal-content{
+  width: 1799px;
+  left: -480px;
+  max-width: 1800px;
+  max-height: 860px;
+  min-width: 1000px;
+  min-height: 860px;
+  resize: both;
+  overflow: auto;
+  position: relative;
+}
+#editleaseActivityModal  .modal-content{
+  width: 1799px;
+  left: -480px;
+  max-width: 1800px;
+  max-height: 860px;
+  min-width: 1000px;
+  min-height: 860px;
+  resize: both;
+  overflow: auto;
+  position: relative;
+}
+
+#AddleaseActivityModal .whole_model,
+#editleaseActivityModal .whole_model {
+  display: flex;
+  flex-wrap: wrap;
+  height: 100%; /* Stretch to fit the resized modal */
+}
+
+#AddleaseActivityModal .leftSideModalContent,
+#AddleaseActivityModal .rightSideModalContent,
+#editleaseActivityModal .leftSideModalContent,
+#editleaseActivityModal .rightSideModalContent {
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 50%; /* Adjustable with flex */
+}
+
+#addbillingModal  .modal-content{
+  width: 1799px;
+  left: -480px;
+  max-width: 1800px;
+  max-height: 860px;
+  min-width: 1000px;
+  min-height: 860px;
+  resize: both;
+  overflow: auto;
+  position: relative;
+}
+#editbillingModal  .modal-content{
+  width: 1799px;
+  left: -480px;
+  max-width: 1800px;
+  max-height: 860px;
+  min-width: 1000px;
+  min-height: 860px;
+  resize: both;
+  overflow: auto;
+  position: relative;
+}
+
+#addbillingModal .whole_model,
+#editbillingModal .whole_model {
+  display: flex;
+  flex-wrap: wrap;
+  height: 100%; /* Stretch to fit the resized modal */
+}
+
+#addbillingModal .leftSideModalContent,
+#addbillingModal .rightSideModalContent,
+#editbillingModal .leftSideModalContent,
+#editbillingModal .rightSideModalContent {
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 50%; /* Adjustable with flex */
+}
+
+#addContactModal .modal-content{
+  width: 1799px;
+  left: -480px;
+  max-width: 1800px;
+  max-height: 860px;
+  min-width: 1000px;
+  min-height: 860px;
+  resize: both;
+  overflow: auto;
+  position: relative;
+}
+#editContactModal .modal-content{
+  width: 1799px;
+  left: -480px;
+  max-width: 1800px;
+  max-height: 860px;
+  min-width: 1000px;
+  min-height: 860px;
+  resize: both;
+  overflow: auto;
+  position: relative;
+}
+
+#addContactModal .whole_model,
+#editContactModal .whole_model {
+  display: flex;
+  flex-wrap: wrap;
+  height: 100%; /* Stretch to fit the resized modal */
+}
+
+#addContactModal .leftSideModalContent,
+#addContactModal .rightSideModalContent,
+#editContactModal .leftSideModalContent,
+#editContactModal .rightSideModalContent {
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 50%; /* Adjustable with flex */
+}
+
+#addleaselogModal .modal-content{
+  width: 1799px;
+  left: -480px;
+  max-width: 1800px;
+  max-height: 860px;
+  min-width: 1000px;
+  min-height: 860px;
+  resize: both;
+  overflow: auto;
+  position: relative;
+}
+#editleaselogModal .modal-content{
+  width: 1799px;
+  left: -480px;
+  max-width: 1800px;
+  max-height: 860px;
+  min-width: 1000px;
+  min-height: 860px;
+  resize: both;
+  overflow: auto;
+  position: relative;
+}
+
+#addleaselogModal .whole_model,
+#editleaselogModal .whole_model {
+  display: flex;
+  flex-wrap: wrap;
+  height: 100%; /* Stretch to fit the resized modal */
+}
+
+#addleaselogModal .leftSideModalContent,
+#addleaselogModal .rightSideModalContent,
+#editleaselogModal .leftSideModalContent,
+#editleaselogModal .rightSideModalContent {
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 50%; /* Adjustable with flex */
+}
+  #AddleaseModal .modal-content,#editleaseModal .modal-content,#AddleaseActivityModal .modal-content
+  ,#editleaseActivityModal .modal-content ,#addbillingModal .modal-content,
+  #editbillingModal .modal-content  ,#addContactModal .modal-content,
+  #editContactModal .modal-content  , 
+  #addleaselogModal .modal-content,
+  #editleaselogModal .modal-content{
+  width: 1799px;
+  left: -480px;
+  
+}
+#sectionsModal .modal-content{
+  width: 1820px;
+  left: -480px;
+}
+#leaseInfoAiModal .modal-content,#leaseActivityAiModal .modal-content,
+#billingInfoAiModal .modal-content ,#contactsAiModal .modal-content,
+#activityLogAiModal .modal-content, #estimateAndPlanAiModal .modal-content{
+  width: 1550px;
+  left: -480px;
+}
+
+#leaseInfoAiModal .modal-content,#leaseActivityAiModal .modal-content,
+#billingInfoAiModal .modal-content ,#contactsAiModal .modal-content,
+#activityLogAiModal .modal-content, #estimateAndPlanAiModal .modal-content{
+  width: 1550px;
+  height: 819px;
+  left: -480px;
+  max-width: 1550px;
+  max-height: 825px;
+  min-width: 600px;
+  min-height: 500px;
+  resize: both;
+  overflow: auto;
+  position: relative;
+  scrollbar-width: none;
+}
+
+.gla_inputBox {
+  width: 90%;
+}
+
+/* //animation modal */
+.transition-all {
+  transition: all 0.3s ease-in-out;
+}
+
+.d-none {
+  display: none !important;
+}
+
+.d-flex {
+  display: flex !important;
+}
+
+.leaseAiHeader {
+  /* width: 1718px; */
+  height: 70px;
+  margin: 15px 15px 0px 15px;
+  padding: 0px 10px 5px 10px;
+  border-radius: 4px;
+  border-bottom: 1px solid #e9e9e9;
+  cursor: move;
+}
+
+.leaseAiHeader p {
+  font-family: Roboto;
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 25.78px;
+  text-align: left;
+  width: 100%;
+  height: 26px;
+  top: 31px;
+  left: 39px;
+}
+
+.modal-header .close {
+  margin: 0px;
+  padding: 0px;
+}
+
+.leaseAiBody {
+  max-height: calc(100% - 125px);
+  border-radius: 4px;
+  border: 1px solid #d9d9d9;
+  background-color: #f3f2f2;
+  margin: 18px 29px 38px 39px;
+  overflow-y: scroll;
+}
+
+.para_content {
+  font-family: Roboto;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 21px;
+  text-align: left;
+  color: #7e7e7e;
+  cursor: pointer;
+}
+
+.para_content h4 {
+  font-size: 15px;
+  margin-bottom: 0px;
+}
+
+.para_content p {
+  width: 100%;
+  margin-bottom: 0px;
+}
+
+.leaseAiBody::-webkit-scrollbar {
+  width: 12px; /* Adjust scrollbar width */
+}
+
+.leaseAiBody::-webkit-scrollbar-track {
+  background: #f3f2f2; /* Track color */
+  border-radius: 10px;
+}
+
+.leaseAiBody::-webkit-scrollbar-thumb {
+  background-color: #aeaeae; /* Thumb color */
+  border-radius: 10px;
+  border: 3px solid #f3f2f2; /* Adds padding around the thumb */
+}
+
+.leaseAiBody::-webkit-scrollbar-thumb:hover {
+  background-color: #aeaeae; /* Thumb hover color */
+}
+
+/* para content dropdown */
+
+.para_dropdown_menu {
+  width: 209px;
+  height: 283px;
+  border-radius: 0px 0px 10px 10px;
+  background: #ffffff;
+  box-shadow: 0px 0px 30px 0px #0000001a;
+  position: absolute;
+  z-index: 1000;
+}
+
+.search_content {
+  width: 209px;
+  height: 44px;
+  padding: 6px 11px 6px 15px;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.search_content input {
+  flex: 1;
+  border: none;
+  outline: none;
+  width: 183px;
+  height: 32px;
+  padding: 6px 11px 6px 15px;
+  border-radius: 8px;
+  border: 0.5px solid #7e7e7e;
+  justify-content: space-between;
+}
+
+.search_content input::placeholder {
+  color: #cacccf;
+}
+
+.search_content img {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  position: absolute;
+  right: 25px;
+}
+
+.dropdowns {
+  width: 209px;
+  height: 228px;
+  overflow-y: scroll;
+  font-family: Inter;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 27.2px;
+  text-align: left;
+}
+
+.para_dropdown_item {
+  width: 209px;
+  height: 44px;
+  padding: 8px 16px 8px 16px;
+  background: #ffffff12;
+  border-bottom: 1px dotted #e3e3e3;
+  cursor: pointer;
+}
+
+.para_dropdown_item span {
+  font-family: Inter;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 27.2px;
+  text-align: left;
+  color: var(--Black, #000000);
+}
+
+.dropdowns :hover {
+  background-color: #f3f6fe;
+}
+
+.dropdowns::-webkit-scrollbar {
+  width: 1px;
+}
+
+.para_dropdown_menu:not(.hidden) {
+  display: block; /* Shows the dropdown */
+}
+
+.addleaseModal_formBody {
+  max-height: 694px;
+  overflow-y: scroll;
+  /* scrollbar-width: none; */
+}
+
+.addleaseModal_formBody::-webkit-scrollbar {
+  width: 12px;
+}
+
+.addleaseModal_formBody::-webkit-scrollbar-track {
+  background: #f3f2f2;
+  border-radius: 10px;
+}
+
+.addleaseModal_formBody::-webkit-scrollbar-thumb {
+  background-color: #aeaeae;
+  border-radius: 10px;
+  border: 3px solid #f3f2f2;
+}
+
+.addleaseModal_formBody::-webkit-scrollbar-thumb:hover {
+  background-color: #aeaeae;
+}
+
+textarea {
+  border: 1px solid #d9d9d9;
+  outline: none;
+  color: #7e7e7e;
+  padding-left: 10px;
+  resize: none;
+}
+hr {
+  margin-top: 30px;
+  height: 1x;
+  border: 1px solid #d9d9d9;
+}
+.modal_buttonsAlignment {
+  padding-right: 60px;
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+  flex-direction: row;
+  justify-content: end;
+}
+.modal_Cancel_But {
+  height: 47px;
+  border-radius: 4px;
+  border: 1px solid #b1b8c4;
+  font-size: 16px;
+  color: #3c4458;
+  background-color: transparent;
+  font-weight: 500;
+  width: 124px;
+}
+.modal_save_btn {
+  height: 47px;
+  border-radius: 4px;
+  border: 1px solid #b1b8c4;
+  font-size: 16px;
+  color: #ffffff;
+  font-weight: 500;
+  width: 124px;
+  background-color: #0d47a1;
+}
+.leftSideModalContent .modal-body {
+  /* padding: 0px !important; */
+  border-right: 1px solid #dee2e6;
+}
+
+.rightSideModalContent .modal-body {
+  padding: 16px 14px !important;
+  max-height: 694px;
+  overflow-y: scroll;
+  border-radius: 4px;
+  border: 1px solid #d9d9d9;
+  margin: 18px 0px 0px 0px;
+}
+
+.rightSideModalContent .modal-body::-webkit-scrollbar {
+  width: 12px;
+}
+
+.rightSideModalContent .modal-body::-webkit-scrollbar-track {
+  background: #f3f2f2;
+  border-radius: 10px;
+}
+
+.rightSideModalContent .modal-body::-webkit-scrollbar-thumb {
+  background-color: #aeaeae;
+  border-radius: 10px;
+  border: 3px solid #f3f2f2;
+}
+
+.rightSideModalContent .modal-body::-webkit-scrollbar-thumb:hover {
+  background-color: #aeaeae;
+}
+
+.modal_label {
+  font-size: 15px;
+  font-weight: 600;
+  font-family: "Roboto", sans-serif;
+}
+
+/* profile dropdown men */
+
+.dropdown_profile_menu {
+  width: 227px;
+  height: 368px;
+  border-radius: 10px;
+  background-color: #ffffff;
+  box-shadow: 0px 0px 30px 0px #0000001a;
+  position: absolute;
+  right: 10px;
+  top: 65px;
+  z-index: 3;
+}
+
+.dropdown_profile_item {
+  width: 100%;
+  height: 61px;
+  padding: 16px 16px 8px 16px;
+  background: #ffffff12;
+  border-bottom: 1px dotted #e3e3e3;
+  transition: background-color 0.3s;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.logout_icon {
+  border-bottom: 0px;
+}
+
+.dropdown_profile_item:hover {
+  background-color: #f3f6fe;
+}
+
+.dropdown_profile_item img {
+  width: 20px;
+  height: 20px;
+}
+
+.dropdown_profile_item span {
+  width: 100%;
+  margin: 0 8px;
+  font-family: Inter;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 27.2px;
+  text-align: left;
+  color: var(--Black, #000000);
+}
+.table-view {
+  font-family: Roboto;
+  position: relative;
+  width: 100%;
+  overflow: hidden; /* Initially hidden */
+}
+
+.table {
+  width: 100%;
+  margin-bottom: 0px !important;
+}
+
+th,
+td {
+  padding: 14px !important;
+  text-align: left;
+  background-color: red;
+  white-space: nowrap; /* Prevent text wrapping */
+}
+.table-view::-webkit-scrollbar,
+.table-wrapper::-webkit-scrollbar {
+  height: 8px; /* Horizontal scrollbar height */
+  width: 8px; /* Vertical scrollbar width */
+}
+
+.table-view::-webkit-scrollbar-thumb,
+.table-wrapper::-webkit-scrollbar-thumb {
+  background-color: #888;
+  border-radius: 4px;
+}
+
+.table-view::-webkit-scrollbar-thumb:hover,
+.table-wrapper::-webkit-scrollbar-thumb:hover {
+  background-color: #555;
+}
+.nexted_table_bgColor{
+  padding-bottom: 0px !important;
+}
+
+.inside_table_header{
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 18.75px;
+  text-align: left;
+  color: #071032 !important;
+  padding-top: 10px;
+}
+
+/* bugs */
+.table_header{
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 18.75px;
+  text-align: left;
+  color: #071032;
+}
+
+.table_items td{
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 33.75px;
+  text-align: left;
+}
+
+thead th {
+  vertical-align: bottom;
+  border: none !important;
+  border-bottom: none !important;
+}
+@media (max-width: 768px) {
+  .modal-content {
+    width: 90%; /* Adjust width for smaller screens */
+  }
+}
+
+/* bug fixes */
+.accordian_right_icons{
+  display: flex;
+ gap: 10px;
+}
+.icon-group{
+  position: relative;
+}
+
+.custom-tooltip {
+  font-family: Roboto;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 18.75px;
+  text-align: left;
+  position: absolute;
+  padding: 5px 10px;
+  border-radius: 5px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  z-index: 1000;
+  border: 1px solid #0d47a1;
+  background: #0d47a1;
+  color: #ffffff;
+
+}
+
+.leaseAiclose_icon{
+  color: var(--White, #FFFFFF);
+}
+
+/* delete confirmation model */
+#confirmationModal .modal-header{
+  align-items: center !important;
+  border-bottom: 1px solid #E9E9E9;
+}
+#confirmationModal .modal-title{
+  font-size: 20px;
+  font-weight: 500;
+  color: #001b3b;
+  font-family: "Roboto", sans-serif;
+}
+#confirmationModal .modal-body{
+  color: #636363;
+  font-family: Roboto;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: left;
+}
+#confirmationModal .modal-body span{
+  color: #000000;
+  font-family: Roboto;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 20px;
+  text-align: left;
+}
+#confirmationModal .modal-footer{
+  color: #000000;
+  font-family: Roboto;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 20px;
+  text-align: left;
+  border-top: 1px solid #E9E9E9;
+}
+#confirmationModal .modal-footer .btn-secondary{
+  background-color: #FFFFFF;
+  color: #000000;
+}
+#confirmationModal .modal-footer .btn-primary{
+  border: 1px solid #0d47a1;
+  background: #0d47a1;
+}
+
+/* toast */
+.toast {
+  position: fixed;
+  top: 25px;
+  right: 35px;
+  border-radius: 12px;
+  background: #ffffff;
+  padding: 20px 35px 20px 25px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+  border-left: 6px solid #0d47a1;
+  overflow: hidden;
+  display: none; 
+  opacity: 0; 
+  transform: translateX(calc(100% +35px));
+  transition: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  z-index: 3;
+}
+
+.toast.show {
+  display: flex; /* Show the toast */
+  opacity: 1; /* Fade in */
+}
+
+
+.toast .toast-content{
+  display: flex;
+  align-items: center;
+}
+
+.toast-content .check{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 35px;
+  width: 35px;
+  background-color: #0d47a1;
+  color: #FFFFFF;
+  font-size: 20px;
+  border-radius: 50%;
+}
+
+.toast-content .message{
+  display: flex;
+  flex-direction: column;
+  margin: 0 20px;
+
+}
+
+.message .text{
+  font-size: 20px;
+  font-weight: 400;
+  color: #666666;
+}
+
+.message .text.text-1{
+  font-weight: 600;
+  color: #333;
+}
+
+.toast .close{
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  padding: 5px;
+  cursor: pointer;
+  opacity: 0.7;
+}
+
+.toast .close:hover{
+  opacity: 1;
+}
+
+.toast .progress{
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 3px;
+  width: 100%;
+  background: #ddd;
+  overflow: hidden;
+}
+
+.toast .progress::before{
+  content: '';
+  position: absolute;
+  bottom: 0;
+  right: 0px;
+  height: 100%;
+  width: 100%;
+  background-color: #0d47a1;
+  animation: progressBar 3s linear forwards;
+}
+
+@keyframes progressBar {
+  0% {
+    width: 100%;
+  }
+  100% {
+    width: 0%;
+  }
+}
+
+.toast.hide {
+  display: none;
+}
+
+/* Style for the "Copied" tooltip */
+
+.copied-message {
+  position: absolute;
+  background-color: #0D47A1;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 20px;  z-index: 10;
+  display: none;
+  white-space: nowrap; 
+  font-family: Roboto;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 18.75px;
+  text-align: left;
+}
+
+.copied-message::after {
+  content: '';
+  position: absolute;
+  bottom: -5px; 
+  right: 30px;
+  width: 10px;
+  height: 10px;
+  background-color: #0D47A1;
+  transform: rotate(45deg);
+  z-index: -1;
+}
+
+/* //loader */
+/* Loader Styling (same as before) */
+.loader {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: inline-block;
+  position: relative;
+  border: 3px solid;
+  border-color: #FFF #FFF transparent transparent;
+  box-sizing: border-box;
+  animation: rotation 1s linear infinite;
+}
+.loader::after,
+.loader::before {
+  content: '';  
+  box-sizing: border-box;
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  margin: auto;
+  border: 3px solid;
+  border-color: transparent transparent #0d47a1 #0d47a1;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  box-sizing: border-box;
+  animation: rotationBack 0.5s linear infinite;
+  transform-origin: center center;
+}
+.loader::before {
+  width: 32px;
+  height: 32px;
+  border-color: #FFF #FFF transparent transparent;
+  animation: rotation 1.5s linear infinite;
+}
+    
+@keyframes rotation {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+} 
+@keyframes rotationBack {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(-360deg);
+  }
+}
+
+/* Center Loader on Screen */
+.loader-container {
+  position: fixed; /* Fix the position relative to the viewport */
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); /* Center horizontally and vertically */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000; /* Ensure it appears above other content */
+  background-color: rgba(0, 0, 0, 0.5); /* Optional: dim the background */
+  width: 100vw;
+  height: 100vh;
+}
+.redirectImage {
+  position: fixed;
+  right: 10px;
+  bottom: 10px;
+  cursor: pointer;
+  z-index: 1000;
+}
+
+.redirectImage img {
+  width: 50px; /* Adjust the size of the icon */
+  height: auto;
+  transition: transform 0.3s ease;
+}
+
+.redirectImage img:hover {
+  transform: scale(1.2); /* Slight zoom effect on hover */
+}
+
+.modal-open .modal {
+  overflow-x: hidden;
+  overflow-y: auto;
+  scrollbar-width: none;
+}
+
+/* media screen for 1600 to 1920 */
+
+@media (min-width: 1600px) and (max-width: 1900px) {
+  .brand_logo {
+    width: 145.05px;
+    height: 38px;
+    margin: 22px 0px 22px 22px;
+}
+  .demo_title{
+    font-family: Roboto;
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 25.78px;
+    text-align: left;
+  }
+  .item_list{
+    width: 478px;
+    height: 46px;
+  }
+  .header_items{
+    width: 674px;
+    height: 80px;
+  }
+  .home_img{
+    width: 24px;
+    height: 23px;
+  }
+  .home_btn{
+    width: 82px;
+    height: 34px;
+    padding: 0px;
+    align-items: center;
+    margin-top: 4px;
+  }
+  .task_img{
+    width: 18px;
+    height: 20px;
+  }
+  .myTask_btn{
+    width: 86px;
+    height: 36px;
+    padding: 0px;
+    align-items: center;
+    margin-top: 4px;
+  }
+  .builder_img{
+    width: 19px;
+    height: 19px;
+  }
+  .reportBuilder_btn{
+    width: 123px;
+    height: 35px;
+    padding: 0px;
+    align-items: center;
+    margin-top: 4px;
+  }
+  .queue_img{
+    width: 17px;
+    height: 17px;
+  }
+  .reportsQueue_btn{
+    width: 136px;
+    height: 33px;
+    padding: 0px;
+    align-items: center;
+    margin-top: 4px;
+  }
+  .item_list a{
+    font-family: Roboto;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 16.41px;
+    text-align: left;
+  }
+  .split_bar{
+    margin: 0px 5px !important;
+  }
+  .profile_items p{
+    font-family: Roboto;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 16.41px;
+    text-align: left;   
+  }
+  .detail_items{
+    width: 523px;
+    height: 40px;
+  }
+  .name_details{
+    width: 399px;
+    height: 20px;
+  }
+  .name_details p{
+    font-family: Roboto;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 20px;
+    letter-spacing: 0.0015em;
+    text-align: left; 
+    width: 399px;
+    height: 20px;
+  }
+  .details_section{
+    justify-content: space-between;
+  }
+  .search_bar{
+    width: 348px;
+    height: 42px;
+    padding: 12px 20px 12px 20px;
+    border-radius: 8px;
+    border: 0.5px 0px 0px 0px;
+    justify-content: space-between;    
+  }
+  .search_icon {
+ 
+    margin-right: -10px;}
+  .search_section{
+    width: 773px;
+  }
+  .search_input{
+    font-family: Roboto;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 16px;
+    text-align: left;
+  }
+  .dropdown_menu{
+    right: 20px;
+  }
+  .label, .value{
+    font-size: 14px;
+  }
+
+  .accordian_lease,
+  .accordian_billing,
+.accordian_lease_activity,
+.accordian_contatcs {
+  padding: 10px 25px;
+}
+
+ .planning_details p{
+    font-size: 14px;
+  }
+  .planning_details span{
+    font-size: 14px;
+  }
+  .lease_activity_info p{
+    font-size: 14px;
+  }
+  .lease_activity_info span{
+    font-size: 14px;
+  }
+ 
+  .planning_details{
+   gap: 20px !important;
+  }
+  #sectionsModal .modal-content {
+    width: 1550px;
+    left: -375px;
+  }
+  #AddleaseModal .modal-content, #editleaseModal .modal-content,
+  #AddleaseActivityModal .modal-content, #editleaseActivityModal .modal-content,
+  #addbillingModal .modal-content, #editbillingModal .modal-content, 
+  #addContactModal .modal-content, #editContactModal .modal-content, 
+  #addleaselogModal .modal-content, #editleaselogModal .modal-content, 
+  #leaseInfoAiModal .modal-content, #leaseActivityAiModal .modal-content, 
+  #billingInfoAiModal .modal-content, #contactsAiModal .modal-content, 
+  #activityLogAiModal .modal-content,#estimateAndPlanAiModal .modal-content {
+    width: 1550px;
+    left: -375px;
+    max-width: 1580px;
+  }
+  .add_leaseModal_header{
+    font-family: Roboto;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 21.09px;
+    text-align: left;
+  }
+  .modal_label{
+    font-family: Roboto;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 18.2px;
+    text-align: left;
+  }
+  .rightSideModalContent .modal-header{
+    align-items: center;
+    padding: 7px;
+  }
+  .message .text{
+    font-size: 16px;
+  }
+  .selected-options{
+    font-size: 14px;
+  }
+  .modal_Cancel_But,.modal_save_btn{
+    font-size: 14px;
+  }
+  .para_content{
+    font-size: 14px;
+  }
+}
+
+/* media screen for 1536 to 1600 */
+@media (min-width: 1536px) and (max-width: 1600px) {
+    .brand_logo {
+      width: 124.05px;
+      height: 32px;
+      margin: 24px 0px 24px 24px;
+}
+
+.demo_title{
+  font-family: Roboto;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 22.78px;
+  text-align: left;
+}
+
+  .item_list{
+    width: 478px;
+    height: 46px;
+  }
+  .header_items{
+    width: 674px;
+    height: 80px;
+  }
+  .home_img{
+    width: 24px;
+    height: 23px;
+  }
+  .home_btn{
+    width: 82px;
+    height: 34px;
+    padding: 0px;
+    align-items: center;
+    margin-top: 4px;
+  }
+  .task_img{
+    width: 18px;
+    height: 20px;
+  }
+  .myTask_btn{
+    width: 86px;
+    height: 36px;
+    padding: 0px;
+    align-items: center;
+    margin-top: 4px;
+  }
+  .builder_img{
+    width: 19px;
+    height: 19px;
+  }
+  .reportBuilder_btn{
+    width: 123px;
+    height: 35px;
+    padding: 0px;
+    align-items: center;
+    margin-top: 4px;
+  }
+  .search_icon{
+    height: 20px;
+    margin-right: -5px;
+    width: 20px;
+  }
+  .queue_img{
+    width: 17px;
+    height: 17px;
+  }
+  .reportsQueue_btn{
+    width: 136px;
+    height: 33px;
+    padding: 0px;
+    align-items: center;
+    margin-top: 4px;
+  }
+  .item_list a{
+    font-family: Roboto;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 16.41px;
+    text-align: left;
+  }
+  .split_bar{
+    margin: 0px 5px !important;
+  }
+  .profile_items p{
+    font-family: Roboto;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 16.41px;
+    text-align: left;   
+  }
+  .detail_items{
+    width: 523px;
+    height: 40px;
+  }
+  .name_details{
+    width: 399px;
+    height: 20px;
+  }
+  .name_details p{
+    font-family: Roboto;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 20px;
+    letter-spacing: 0.0015em;
+    text-align: left; 
+    width: 399px;
+    height: 20px;
+  }
+  .details_section{
+    justify-content: space-between;
+  }
+  .search_bar{
+    width: 335px;
+    height: 42px;
+    padding: 12px 20px 12px 20px;
+    border-radius: 8px;
+    justify-content: space-between;    
+  }
+  .search_input{
+    padding: 0;
+  }
+  
+  .search_section{
+    width: 760px;
+  }
+  .Add_plusIcon {
+    height: 40px;
+    width: 127px;
+  }
+  .add_record_btn{
+    font-size: 16px;
+  }
+  .search_input{
+    font-family: Roboto;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 16px;
+    text-align: left;
+  }
+  .details_left_arrow,
+  .details_right_arrow ,.toggle_menu{
+  width: 37px;
+  height: 37px;
+}
+.accordian_right_icons img{
+  width: 37px;
+  height: 37px;
+}
+  .dropdown_menu{
+    right: 20px;
+  }
+  .dropdown_profile_item span{
+font-size: 13px;
+  }
+  .dropdown_item span{
+    font-size: 13px;
+  }
+
+  .label, .value{
+    font-size: 13px;
+  }
+  .accordian_label{
+    font-size: 23px;
+  }
+  .nt-table {
+    font-size: 15px;
+  }
+  .table_items td {
+    font-size: 15px;
+  }
+  
+  .planning_details{
+   
+    gap: 20px !important;
+  }
+  .planning_details p{
+    font-size: 13px;
+  }
+  .planning_details span{
+    font-size: 13px;
+  }
+  .lease_activity_info p{
+    font-size: 13px;
+  }
+  .lease_activity_info span{
+    font-size: 13px;
+  }
+  #sectionsModal .modal-content {
+    width: 1420px;
+    left: -322px;
+  }
+  #AddleaseModal .modal-content, #editleaseModal .modal-content,
+  #AddleaseActivityModal .modal-content, #editleaseActivityModal .modal-content,
+  #addbillingModal .modal-content, #editbillingModal .modal-content, 
+  #addContactModal .modal-content, #editContactModal .modal-content, 
+  #addleaselogModal .modal-content, #editleaselogModal .modal-content, 
+  #leaseInfoAiModal .modal-content, #leaseActivityAiModal .modal-content, 
+  #billingInfoAiModal .modal-content, #contactsAiModal .modal-content, 
+  #activityLogAiModal .modal-content,#estimateAndPlanAiModal .modal-content {
+    width: 1445px;
+    left: -320px;
+    max-width: 1470px;
+  }
+  .add_leaseModal_header{
+    font-family: Roboto;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 21.09px;
+    text-align: left;
+  }
+  .modal_label{
+    font-family: Roboto;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 18.2px;
+    text-align: left;
+  }
+  .rightSideModalContent .modal-header{
+    align-items: center;
+    padding: 7px;
+  }
+  .message .text{
+    font-size: 16px;
+  }
+  .selected-options{
+    font-size: 14px;
+  }
+  .modal_Cancel_But,.modal_save_btn{
+    font-size: 14px;
+  }
+  .para_content{
+    font-size: 14px;
+  }
+  .para_dropdown_menu{
+    width: 190px;
+  }
+  .search_content{
+    width: 190px;
+  }
+  .search_content input{
+    width: 165px;
+  }
+  .dropdowns{
+    width: 190px;
+  }  
+}
+
+/* media screen for 1440 to 1536 */
+@media (min-width: 1440px) and (max-width: 1536px) {
+  .brand_logo {
+    width: 109.05px;
+    height: 32px;
+    margin: 22px 0px 22px 22px;
+  }
+  .demo_title{
+    font-family: Roboto;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 25.78px;
+    text-align: left;
+  }
+  .item_list{
+    width: 478px;
+    height: 46px;
+  }
+  .header_items{
+    width: 674px;
+    height: 80px;
+  }
+  .home_img{
+    width: 24px;
+    height: 23px;
+  }
+  .home_btn{
+    width: 82px;
+    height: 34px;
+    padding: 0px;
+    align-items: center;
+    margin-top: 4px;
+  }
+  .task_img{
+    width: 18px;
+    height: 20px;
+  }
+  .myTask_btn{
+    width: 86px;
+    height: 36px;
+    padding: 0px;
+    align-items: center;
+    margin-top: 4px;
+  }
+  .builder_img{
+    width: 19px;
+    height: 19px;
+  }
+  .reportBuilder_btn{
+    width: 123px;
+    height: 35px;
+    padding: 0px;
+    align-items: center;
+    margin-top: 4px;
+  }
+  .queue_img{
+    width: 17px;
+    height: 17px;
+  }
+  .reportsQueue_btn{
+    width: 136px;
+    height: 33px;
+    padding: 0px;
+    align-items: center;
+    margin-top: 4px;
+  }
+  .item_list a{
+    font-family: Roboto;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 16.41px;
+    text-align: left;
+  }
+ 
+  .split_bar{
+    margin: 0px  0px ;
+    margin-right: 0.5rem;
+    margin-left: 0;
+  }
+  .profile_items p{
+    font-family: Roboto;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 16.41px;
+    text-align: left;   
+  }
+  .detail_items{
+    width: 523px;
+    height: 40px;
+  }
+  .name_details{
+    width: 399px;
+    height: 20px;
+  }
+  .name_details p{
+    font-family: Roboto;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 20px;
+    letter-spacing: 0.0015em;
+    text-align: left; 
+    width: 399px;
+    height: 20px;
+  }
+  .details_section{
+    justify-content: space-between;
+  }
+  .search_bar{
+    width: 304px;
+    height: 38px;
+    padding: 12px 20px 12px 20px;
+    border-radius: 8px;
+    justify-content: space-between;    
+  }
+  .search_section{
+    width: 700px;
+  }
+  .search_input{
+    font-family: Roboto;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 16px;
+    text-align: left;
+  }
+  .status_section p{
+    font-size: 13px;
+    width: 100%;
+  }
+  .status_section span{
+    font-size: 13px;
+  }
+  .dropdown_menu{
+    right: 20px;
+  }
+  .Add_plusIcon {
+    height: 35px;
+    width: 127px;
+  }
+  .add_record_btn{
+    font-size: 13px;
+   }
+   .search_icon {
+ 
+    margin-right: -10px;}
+  .grid-container{
+    grid-template-columns: repeat(6, 1fr);
+  }
+  .grid-container1{
+    grid-template-columns: repeat(6, 1fr);
+  }
+  .grid-item.full-width {
+    grid-column: span 5;
+  }
+  .grid-item.full-width1 {
+    grid-column: span 5;
+  }
+  .planning_details{
+    grid-template-columns: repeat(6, 1fr);
+    gap: 20px !important;
+  }
+  .accordian_lease, .accordian_billing, .accordian_lease_activity, .accordian_contatcs {
+    padding: 10px 10px;
+  }
+  .dropdown_item span, .dropdown_profile_item span{
+    font-size: 13px;
+  }
+  .sections_button p, .collapse_all_button p, .expand_all_button p{
+    font-size: 14px;
+  }
+  #confirmationModal .modal-title{
+    font-size: 16px;
+  }
+  #confirmationModal .modal-body, #confirmationModal .modal-body span{
+    font-size: 14px;
+  }
+  #confirmationModal .modal-footer .btn-secondary, .btn-primary{
+    font-size: 14px;
+  }
+  .collapsible-body {
+    padding-bottom: 10px;
+  }
+  .accordian_right_icons img {
+    width: 35px;
+    height: 35px;
+  }
+  .details_left_arrow,
+  .details_right_arrow ,.toggle_menu{
+    width: 35px;
+    height: 35px;
+  }
+  .workflow_bar{
+    justify-content: space-evenly;
+  }
+  .accordian_label{
+    font-size: 20px;
+  }
+  #sectionsModal .modal-content {
+    width: 1360px;
+    left: -275px;
+  }
+  #AddleaseModal .modal-content, #editleaseModal .modal-content,
+  #AddleaseActivityModal .modal-content, #editleaseActivityModal .modal-content,
+  #addbillingModal .modal-content, #editbillingModal .modal-content, 
+  #addContactModal .modal-content, #editContactModal .modal-content, 
+  #addleaselogModal .modal-content, #editleaselogModal .modal-content, 
+  #leaseInfoAiModal .modal-content, #leaseActivityAiModal .modal-content, 
+  #billingInfoAiModal .modal-content, #contactsAiModal .modal-content, 
+  #activityLogAiModal .modal-content,#estimateAndPlanAiModal .modal-content {
+    width: 1345px;
+    left: -270px;
+    max-width: 1400px;
+  }
+  .add_leaseModal_header{
+    font-family: Roboto;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 21.09px;
+    text-align: left;
+  }
+  .modal_label{
+    font-family: Roboto;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 18.2px;
+    text-align: left;
+  }
+  .rightSideModalContent .modal-header{
+    align-items: center;
+    padding: 7px;
+  }
+  .message .text{
+    font-size: 16px;
+  }
+  .selected-options{
+    font-size: 14px;
+  }
+  .modal_Cancel_But,.modal_save_btn{
+    font-size: 14px;
+  }
+  .para_content{
+    font-size: 14px;
+  }
+  .para_dropdown_menu{
+    width: 190px;
+  }
+  .search_content{
+    width: 190px;
+  }
+  .search_content input{
+    width: 165px;
+  }
+  .dropdowns{
+    width: 190px;
+  }
+  .lease_activity_info{
+    grid-template-columns: repeat(6, 1fr);
+  }
+  .lease_log_two{
+    margin-top: 115px !important;
+  } 
+  .lease_activity_section_two{
+    height: 320px;
+  }
+  #sectionsModal {
+    top: 55px;
+  }
+  .accordian_label{
+    font-size: 20px;
+  }
+  .label, .value{
+    font-size: 12px;
+  }
+  .nt-table{
+    font-size: 12px;
+  }
+  .table_items td{
+    font-size: 12px;
+  }
+  .planning_details p, .planning_details span{
+    font-size: 12px;
+  }
+  .lease_activity_info p, .lease_activity_info span{
+    font-size: 12px;
+  }
+  .estimate_heading h5{
+    font-size: 16px;
+  }
+  .leaseAiHeader p{
+    font-size: 16px;
+  }
+  .para_content h4{
+    font-size: 13px;
+  }
+}
+
+/* media screen for 1366 to 1440 */
+@media (min-width: 1366px) and (max-width: 1440px) {
+  .brand_logo {
+    width: 109.05px;
+    height: 32px;
+    margin: 22px 0px 22px 22px;
+}
+  .demo_title{
+    font-family: Roboto;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 25.78px;
+    text-align: left;
+  }
+  .item_list{
+    width: 478px;
+    height: 46px;
+  }
+  .header_items{
+    width: 674px;
+    height: 80px;
+  }
+  .home_img{
+    width: 24px;
+    height: 23px;
+  }
+  .home_btn{
+    width: 82px;
+    height: 34px;
+    padding: 0px;
+    align-items: center;
+    margin-top: 4px;
+  }
+  .task_img{
+    width: 18px;
+    height: 20px;
+  }
+  .myTask_btn{
+    width: 86px;
+    height: 36px;
+    padding: 0px;
+    align-items: center;
+    margin-top: 4px;
+  }
+  .builder_img{
+    width: 19px;
+    height: 19px;
+  }
+  .reportBuilder_btn{
+    width: 123px;
+    height: 35px;
+    padding: 0px;
+    align-items: center;
+    margin-top: 4px;
+  }
+  .queue_img{
+    width: 17px;
+    height: 17px;
+  }
+  .reportsQueue_btn{
+    width: 136px;
+    height: 33px;
+    padding: 0px;
+    align-items: center;
+    margin-top: 4px;
+  }
+  .item_list a{
+    font-family: Roboto;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 16.41px;
+    text-align: left;
+  }
+  .split_bar{
+    margin: 0px  0px ;
+    margin-right: 0.5rem;
+    margin-left: 0;
+  }
+  .profile_items p{
+    font-family: Roboto;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 16.41px;
+    text-align: left;   
+  }
+  .detail_items{
+    width: 503px;
+    height: 40px;
+  }
+  .name_details{
+    width: 399px;
+    height: 20px;
+  }
+  .name_details p{
+    font-family: Roboto;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 20px;
+    letter-spacing: 0.0015em;
+    text-align: left; 
+    width: 399px;
+    height: 20px;
+  }
+  .details_section{
+    justify-content: space-between;
+  }
+  .search_bar{
+    width: 300px;
+    height: 36px;
+    padding: 12px 20px 12px 20px;
+    border-radius: 8px;
+    justify-content: space-between;    
+  }
+  .search_section{
+    width: 700px;
+  }
+  .search_icon {
+ 
+    margin-right: -10px;}
+  .search_input{
+    font-family: Roboto;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 16px;
+    text-align: left;
+    padding: 0px;
+  }
+  .status_section p{
+    font-size: 13px;
+    width: 100%;
+  }
+  .status_section span{
+    font-size: 13px;
+  }
+  .dropdown_menu{
+    right: 30px;
+  }
+  .Add_plusIcon {
+    height: 35px;
+    width: 127px;
+  }
+  .add_record_btn{
+    font-size: 13px;
+  }
+  .grid-container{
+    grid-template-columns: repeat(6, 1fr);
+  }
+  .grid-container1{
+    grid-template-columns: repeat(6, 1fr);
+  }
+  .grid-item.full-width {
+    grid-column: span 5;
+  }
+  .grid-item.full-width1 {
+    grid-column: span 5;
+  }
+  .planning_details{
+    grid-template-columns: repeat(6, 1fr);
+    gap: 20px !important;
+  }
+  .accordian_lease, .accordian_billing, .accordian_lease_activity, .accordian_contatcs {
+    padding: 10px 10px;
+  }
+  .dropdown_item span, .dropdown_profile_item span{
+    font-size: 13px;
+  }
+  .sections_button p, .collapse_all_button p, .expand_all_button p{
+    font-size: 14px;
+  }
+  #confirmationModal .modal-title{
+    font-size: 16px;
+  }
+  #confirmationModal .modal-body, #confirmationModal .modal-body span{
+    font-size: 14px;
+  }
+  #confirmationModal .modal-footer .btn-secondary, .btn-primary{
+    font-size: 14px;
+  }
+  .collapsible-body {
+    padding-bottom: 10px;
+  }
+  .accordian_right_icons img {
+    width: 35px;
+    height: 35px;
+  }
+  .details_left_arrow,
+  .details_right_arrow ,.toggle_menu{
+    width: 35px;
+    height: 35px;
+  }
+  .workflow_bar{
+    justify-content: space-evenly;
+  }
+  #sectionsModal .modal-content {
+    width: 1320px;
+    left: -255px;
+  }
+  #AddleaseModal .modal-content, #editleaseModal .modal-content,
+  #AddleaseActivityModal .modal-content, #editleaseActivityModal .modal-content,
+  #addbillingModal .modal-content, #editbillingModal .modal-content, 
+  #addContactModal .modal-content, #editContactModal .modal-content, 
+  #addleaselogModal .modal-content, #editleaselogModal .modal-content, 
+  #leaseInfoAiModal .modal-content, #leaseActivityAiModal .modal-content, 
+  #billingInfoAiModal .modal-content, #contactsAiModal .modal-content, 
+  #activityLogAiModal .modal-content,#estimateAndPlanAiModal .modal-content {
+    width: 1310px;
+    left: -240px;
+    max-width: 1300px;
+  }
+  .add_leaseModal_header{
+    font-family: Roboto;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 21.09px;
+    text-align: left;
+  }
+  .modal_label{
+    font-family: Roboto;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 18.2px;
+    text-align: left;
+  }
+  .rightSideModalContent .modal-header{
+    align-items: center;
+    padding: 7px;
+  }
+  .message .text{
+    font-size: 14px;
+  }
+  .selected-options{
+    font-size: 13px;
+  }
+  .modal_Cancel_But,.modal_save_btn{
+    font-size: 13px;
+  }
+  .para_content{
+    font-size: 13px;
+  }
+  .para_dropdown_menu{
+    width: 190px;
+  }
+  .search_content{
+    width: 190px;
+  }
+  .search_content input{
+    width: 165px;
+  }
+  .dropdowns{
+    width: 190px;
+  }
+  .lease_activity_info{
+    grid-template-columns: repeat(6, 1fr);
+  }
+  .lease_log_two{
+    margin-top: 115px !important;
+  } 
+  .lease_activity_section_two{
+    height: 320px;
+  }
+  #sectionsModal {
+    top: 20px;
+  }
+  .accordian_label{
+    font-size: 20px;
+  }
+  .label, .value{
+    font-size: 12px;
+  }
+  .nt-table{
+    font-size: 12px;
+  }
+  .table_items td{
+    font-size: 12px;
+  }
+  .planning_details p, .planning_details span{
+    font-size: 12px;
+  }
+  .lease_activity_info p, .lease_activity_info span{
+    font-size: 12px;
+  }
+  .estimate_heading h5{
+    font-size: 16px;
+  }
+  .leaseAiHeader p{
+    font-size: 16px;
+  }
+  .para_content h4{
+    font-size: 13px;
+  }
+}
+
+/* media screen for 1280 to 1366 */
+
+@media (min-width: 1250px) and (max-width: 1366px) {
+  .brand_logo {
+    width: 109.05px;
+    height: 32px;
+    margin: 22px 0px 22px 22px;
+}
+
+  .demo_title{
+    font-family: Roboto;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 22.78px;
+    text-align: left;
+  }
+ 
+  .split_bar{
+    margin: 0px  0px ;
+    margin-right: 0.5rem;
+    margin-left: 0;
+  }
+  .item_list{
+    width: 478px;
+    height: 46px;
+  }
+  .header_items{
+    width: 674px;
+    height: 80px;
+  }
+  .home_img{
+    width: 24px;
+    height: 23px;
+  }
+  .home_btn{
+    width: 82px;
+    height: 34px;
+    padding: 0px;
+    align-items: center;
+    margin-top: 4px;
+  }
+  .task_img{
+    width: 18px;
+    height: 20px;
+  }
+  .myTask_btn{
+    width: 86px;
+    height: 36px;
+    padding: 0px;
+    align-items: center;
+    margin-top: 4px;
+  }
+  .builder_img{
+    width: 19px;
+    height: 19px;
+  }
+  .reportBuilder_btn{
+    width: 123px;
+    height: 35px;
+    padding: 0px;
+    align-items: center;
+    margin-top: 4px;
+  }
+  .queue_img{
+    width: 17px;
+    height: 17px;
+  }
+  .reportsQueue_btn{
+    width: 136px;
+    height: 33px;
+    padding: 0px;
+    align-items: center;
+    margin-top: 4px;
+  }
+  .item_list a{
+    font-family: Roboto;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 16.41px;
+    text-align: left;
+    text-wrap: nowrap;
+  }
+  .profile_items {
+    width: 170px;
+    margin: 14px 1px 15px 7px;
+  }
+ 
+  .profile_items p{
+    font-family: Roboto;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 16.41px;
+    text-align: left;   
+  }
+  .details_left_arrow,
+  .details_right_arrow ,.toggle_menu{
+  width: 35px;
+  height: 35px;
+}
+.workflow_bar{
+  justify-content: space-evenly;
+}
+  .detail_items{
+    width: 503px;
+    height: 40px;
+  }
+  .name_details{
+    width: 399px;
+    height: 20px;
+  }
+  .name_details p{
+    font-family: Roboto;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 20px;
+    letter-spacing: 0.0015em;
+    text-align: left; 
+    width: 399px;
+    height: 20px;
+  }
+  .details_section{
+    justify-content: space-between;
+  }
+  .search_bar{
+    width: 226px;
+    height: 36px;
+    border-radius: 8px;
+    justify-content: space-between;    
+  }
+  .search_section{
+    width: 622px;
+  }
+  .search_input{
+    font-family: Roboto;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 16px;
+    text-align: left;
+  }
+
+  .Add_plusIcon {
+    height: 35px;
+    width: 127px;
+  }
+  .add_record_btn{
+    font-size: 13px;
+  }
+  .accordian_lease, .accordian_billing, .accordian_lease_activity, .accordian_contatcs {
+    padding: 10px 10px;
+}
+.dropdown_item span, .dropdown_profile_item span{
+  font-size: 13px;
+}
+.sections_button p, .collapse_all_button p, .expand_all_button p{
+  font-size: 14px;
+}
+#confirmationModal .modal-title{
+  font-size: 16px;
+}
+#confirmationModal .modal-body, #confirmationModal .modal-body span{
+  font-size: 14px;
+}
+#confirmationModal .modal-footer .btn-secondary, .btn-primary{
+  font-size: 14px;
+}
+
+.collapsible-body {
+  padding-bottom: 10px;
+}
+.accordian_right_icons img {
+width: 35px;
+height: 35px;
+ 
+}
+.status_section span {
+ font-size: 13px;
+ }
+.status_section p {
+    font-size: 12px;
+    width: 100px;
+  }
+  .dropdown_menu{
+    right: 30px;
+  }
+
+  .planning_details{
+   gap: 20px !important;
+  }
+  #sectionsModal .modal-content {
+    width: 1175px;
+    left: -200px;
+  }
+  #AddleaseModal .modal-content, #editleaseModal .modal-content,
+  #AddleaseActivityModal .modal-content, #editleaseActivityModal .modal-content,
+  #addbillingModal .modal-content, #editbillingModal .modal-content, 
+  #addContactModal .modal-content, #editContactModal .modal-content, 
+  #addleaselogModal .modal-content, #editleaselogModal .modal-content, 
+  #leaseInfoAiModal .modal-content, #leaseActivityAiModal .modal-content, 
+  #billingInfoAiModal .modal-content, #contactsAiModal .modal-content, 
+  #activityLogAiModal .modal-content,#estimateAndPlanAiModal .modal-content {
+    width: 1210px;
+    left: -200px;
+    max-width: 1211px;
+  }
+  .add_leaseModal_header{
+    font-family: Roboto;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 21.09px;
+    text-align: left;
+  }
+  .modal_label{
+    font-family: Roboto;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 18.2px;
+    text-align: left;
+  }
+  .rightSideModalContent .modal-header{
+    align-items: center;
+    padding: 7px;
+  }
+  .message .text{
+    font-size: 14px;
+  }
+  .selected-options{
+    font-size: 13px;
+  }
+  .modal_Cancel_But,.modal_save_btn{
+    font-size: 13px;
+  }
+  .para_content{
+    font-size: 13px;
+  }
+  .para_dropdown_menu{
+    width: 190px;
+  }
+  .search_content{
+    width: 190px;
+  }
+  .search_content input{
+    width: 165px;
+  }
+  .dropdowns{
+    width: 190px;
+  }
+  .lease_log_two{
+    margin-top: 115px !important;
+  } 
+
+  #sectionsModal {
+    top: 10px;
+  }
+  .accordian_label{
+    font-size: 18px;
+   
+  }
+  .label, .value{
+    font-size: 12px;
+  }
+  .nt-table{
+    font-size: 12px;
+  }
+  .table_items td{
+    font-size: 12px;
+  }
+  .planning_details p, .planning_details span{
+    font-size: 12px;
+  }
+  .lease_activity_info p, .lease_activity_info span{
+    font-size: 12px;
+  }
+  .estimate_heading h5{
+    font-size: 16px;
+  }
+  .leaseAiHeader p{
+    font-size: 16px;
+  }
+  .para_content h4{
+    font-size: 13px;
+  }
+  .lease_activity_section_two{
+    height: 318px;
+  }
+}
+.Fixed_drawer {
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  right: 0;
+  top: 40%;
+  gap: 10px;
+  padding: 8px;
+  z-index: 10;
+  background: #0d47a1;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+}
+
+.Fixed_drawer img {
+  width: 27px;
+  height: 27px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease; /* Smooth transition */
+}
+
+.Fixed_drawer img:hover {
+  background: #093c8a;
+  transform: scale(1.1); /* Slight zoom effect */
+}
+
+/* bug fixes */
+.nexted_table_bgColor{
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+  background-color: red;
+  border-radius: 4px;
+  padding: 10px;
+}
+
+#element {
+  position: absolute;
+  background-color: #ffffff;
+  left: 40px;
+  top:  40px;
+  width: 100px;
+  height: 100px;
+  border-radius: 5px;
+}
+.resizable-modal {
+  position: absolute;
+  scrollbar-width: none;
+ }
+ tr:nth-child(odd):not(:nth-child(1)):not(:nth-child(4)):hover td {
+  background-color: #CCE7FF !important; /* Vibrant sky blue */
+}
+
+/* Hover effect for even rows, excluding the first row */
+tr:nth-child(even):not(:nth-child(1)):not(:nth-child(4)):hover td {
+  background-color: #CCE7FF !important; /* Vibrant sky blue */
+}
+tr:nth-child(even) td {
+  background-color: #F9FBFD !important; /* Soft light gray-blue */
+    
+}
+tr:nth-child(odd) td {
+  background-color: #F1F4F8 !important;
+    
+}
+
+/* resize styles */
+.dj-modal { 
+  position: fixed; 
+  top: 0; 
+  left: 0; 
+  width: 100%; 
+  height: 100%; 
+  background-color: rgba(0, 0, 0, 0.5); 
+  /* Semi-transparent dark background */ 
+  z-index: 99999; 
+  overflow: hidden; 
+  /* Prevent background scrolling */ 
+} 
+
+.dj-modal-content { 
+  display: block;
+  position: relative;
+  height: 600px;
+  width: 1100px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  min-width: 500px;
+  max-width: 1300px;
+  min-height: 600px;
+  max-height: 750px;
+  top: 50px;
+  margin: auto;
+} 
+
+.bottomRight { 
+  display: block; 
+  position: absolute; 
+  height: 15px; 
+  width: 15px; 
+  background: #ffffff; 
+  right: 0; 
+  bottom: 0; 
+} 
+
+.bottomLeft { 
+  display: block; 
+  position: absolute; 
+  height: 15px; 
+  width: 15px; 
+  background: #ffffff; 
+  left: 0; 
+  bottom: 0; 
+} 
+
+.topLeft { 
+  display: block; 
+  position: absolute; 
+  height: 15px; 
+  width: 15px; 
+  background: #ffffff; 
+  left: 0; 
+  top: 0; 
+} 
+
+.topRight { 
+  display: block; 
+  position: absolute; 
+  height: 15px; 
+  width: 15px; 
+  background: #ffffff; 
+  right: 0; 
+  top: 0; 
+} 
+
+.top { 
+  display: block; 
+  position: absolute; 
+  height: 3px; 
+  width: 100%; 
+  background: white; 
+} 
+
+.left { 
+  display: block; 
+  position: absolute; 
+  height: 100%; 
+  width: 3px; 
+  background: white; 
+  left: 0; 
+} 
+
+.right { 
+  display: block; 
+  position: absolute; 
+  height: 100%; 
+  width: 3px; 
+  background: white; 
+  right: 0; 
+} 
+
+.bottom { 
+  display: block; 
+  position: absolute; 
+  height: 3px; 
+  width: 100%; 
+  background: white; 
+  bottom: 0; 
+}
+
+.no-scroll {
+  overflow: hidden;
+}
